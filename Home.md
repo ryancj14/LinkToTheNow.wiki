@@ -8,7 +8,19 @@ Clicking on the following links will take you to my Immerse Notes, Projects, and
 - My Technical Presentation 2020
 - My Immerse Summary 
 
-The following are links to my various interests:
+My Life and Adventures:
+Ages | Place
+---  | ---
+Born | Utah
+0-3  | Maryland
+4-9  | Washington
+10-12| Georgia
+13-15| Germany
+16-18| Colorado
+19-20| Albania and Kosovo
+20-21| Utah
+
+My various entertainment interests:
 - Movies and TV Shows
 - Books
 - Board Games
