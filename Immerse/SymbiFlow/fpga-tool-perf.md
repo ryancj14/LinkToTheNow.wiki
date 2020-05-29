@@ -3,8 +3,6 @@ Download Process for fpga-tool-perf:
 1. Clone from https://github.com/SymbiFlow/fpga-tool-perf
 2. Cloned and prepared:
     - arachne-pnr: git 5d830dd
-    - fpga-tool-perf: git v0.0.1
-      - installed the most recent version
     - iCEcube2: release 2017.08.27940
       - Unable to install yet
     - icestorm : git 542e9ef
@@ -20,7 +18,9 @@ Download Process for fpga-tool-perf:
       - tried to make but didn't work due to an error that may have something to do installing libgtk-3
     - yosys: git e275692e
       - followed the instructions on the ReadMe.md
-3.
+3. Back to fpga-tool-perf
+    - `$ git submodule init`
+    - `$ git submodule update`
 4.
 5.
  
