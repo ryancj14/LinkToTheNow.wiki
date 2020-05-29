@@ -5,11 +5,11 @@ Download Process for fpga-tool-perf:
     - arachne-pnr: git 5d830dd
     - iCEcube2: release 2017.08.27940
       - Unable to install yet. Once you create an account it takes some time (up to 2 business days) for you to actually gain access to downloading the programs. This applies to Radiant as well (same account).
-      - It does look like this needs to be installed before continuing.
+      - It does look like this needs to be installed before continuing. This is the website to install it from when I have proper access (http://www.latticesemi.com/iCEcube2)
     - icestorm : git 542e9ef
     - nextpnr: git 7da64ee
     - Radiant: release 1.0.0.350.6
-      - Unable to install yet
+      - Unable to use yet. Need to go to this website when I have proper access get a license to use this software. (http://www.latticesemi.com/Support/Licensing/DiamondAndiCEcube2SoftwareLicensing/Radiant)
     - symbiflow-arch-defs: git 8232130
       - followed the instructions on the ReadMe.md
       - had to install a newer version of cmake for this to work (took some time)
@@ -19,6 +19,11 @@ Download Process for fpga-tool-perf:
       - tried to make but didn't work due to an error that may have something to do installing libgtk-3
     - yosys: git e275692e
       - followed the instructions on the ReadMe.md
+    - vivado
+      - already done
+    - icepack
+    - icetime
+    - icebox_hlc2asc
 3. Back to fpga-tool-perf
     - `$ git submodule init`
     - `$ git submodule update`
