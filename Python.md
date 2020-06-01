@@ -170,3 +170,14 @@ print(car2.description())
 Fer is a red convertible worth $60000.00.
 Jump is a blue van worth $10000.00.
 ```
+***
+### Self
+self represents the instance of the class. By using the “self” keyword we can access the attributes and methods of the class in python. It binds the attributes with the given arguments.
+
+The reason you need to use self. is because Python does not use the @ syntax to refer to instance attributes. Python decided to do methods in a way that makes the instance to which the method belongs be passed automatically, but not received automatically: the first parameter of methods is the instance the method is called on
+
+Essentially, self should be in every method definition within a class. 
+
+Self is a convention and not a real python keyword
+self is a parameter in the function and the user can use another parameter name in place of it, but it is advisable to use self because it increase the readability of code.
+***
