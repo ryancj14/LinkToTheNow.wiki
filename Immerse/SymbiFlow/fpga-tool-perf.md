@@ -9,7 +9,7 @@ Download Process for fpga-tool-perf:
     - icestorm : git 542e9ef
     - nextpnr: git 7da64ee
     - Radiant: release 1.0.0.350.6
-      - Unable to use yet. Need to go to this website when I have proper access get a license to use this software. (http://www.latticesemi.com/Support/Licensing/DiamondAndiCEcube2SoftwareLicensing/Radiant)
+      - Had to go to this website after a few days to get a license to use this software. (http://www.latticesemi.com/Support/Licensing/DiamondAndiCEcube2SoftwareLicensing/Radiant)
     - symbiflow-arch-defs: git 8232130
       - followed the instructions on the ReadMe.md
       - had to install a newer version of cmake for this to work (took some time)
@@ -21,12 +21,14 @@ Download Process for fpga-tool-perf:
       - followed the instructions on the ReadMe.md
     - vivado
       - already done
-    - icepack
-    - icetime
-    - icebox_hlc2asc
 3. Back to fpga-tool-perf
     - `$ git submodule init`
     - `$ git submodule update`
-4.
+    - Make sure that VIVADO_SETTINGS is set pointing to vivado's setting64.sh
+    - `make conda`
+    - With the conda environment correctly installed, run the following to activate the environment:
+      - `source env.sh`
+    - Once the environment settings has been sourced, you are ready to proceed with the tests
+4. 
 5.
  
