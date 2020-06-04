@@ -1,0 +1,153 @@
+### MCU
+- Ironman
+- The Incredible Hulk
+- Ironman 2
+- Thor
+- Captain America: First Avenger
+- The Avengers
+- Ironman 3
+- Thor 2: The Dark World
+- Captain Marvel
+- Captain America: Winter Soldier
+- Gaurdians of the Galaxy
+- Avengers: Age of Ultron
+- Antman
+- Captain America: Civil War
+- Dr. Strange
+- Gaurdians of the Galaxy Vol. 2
+- Spiderman: Homecoming
+- Black Panther
+- Thor: Ragnarok
+- Avengers: Infinity War
+- Antman and the Wasp
+- Captain Marvel
+- Avengers: Infinity War
+- Avengers: Endgame
+- Avengers: Endgame
+- Antman and the Wasp
+- Spiderman: Far from Home
+- Avengers: Endgame
+- Dr. Strange
+- Avengers: Infinity War
+- Antman and the Wasp
+- Captain Marvel
+- Avengers: Endgame
+- Spiderman: Far from Home
+
+### Star Wars
+- Solo
+- A New Hope
+- The Empire Strikes Back
+- Return of the Jedi
+- The Phantom Menace
+- Attack of the Clones
+- Revenge of the Sith
+- The Force Awakens
+- The Last Jedi
+- Rogue One
+- The Rise of Skywalker
+- Solo
+
+### Pixar
+- Monsters Inc.
+- Toy Story 2
+- Toy Story 4
+- Coco
+- Toy Story 4
+- Cars 3
+
+### Disney
+- Wreck it Ralph 2
+- Hercules
+- Mary Poppins 2
+- The Lion King (2019)
+- Aladdin (2019)
+- Noelle
+- Frozen
+- Frozen II
+- High School Musical 2
+
+### Lord of the Rings
+- The Return of the King
+- The Fellowship of the Ring
+- The Two Towers
+- An Unexpected Journey
+- The Desolation of Smaug
+- The Battle of Five Armies
+- An Unexpected Journey
+- The Desolation of Smaug
+- The Battle of Five Armies
+
+### Other
+- Spiderman: Into the Spiderverse
+- Glass
+- Mamma Mia 2
+- Bourne Identity
+- Bourne Supremacy
+- Bourne Ultimatum
+- Jason Bourne
+- What Lies Beneath
+- Super 8
+- National Treasure
+- The Lego Movie 2
+- Top Gun
+- The Boy who Harnessed the Wind
+- Free Solo
+- Footloose
+- Monty Python and the Holy Grail
+- Jaws
+- Pitch Perfect
+- Indiana Jones: Raiders of the Lost Ark
+- Spiderman: Into the Spiderverse
+- Rocky
+- Jumanji: Into the Jungle
+- Sherlock Holmes
+- Rocky II
+- Detective Pikachu
+- Rocky III
+- Rocky IV
+- The Matrix
+- Rocky Balboa
+- Creed
+- The Lego Movie
+- Creed II
+- Green Book
+- Hot Rod
+- Maze Runner
+- Get Smart
+- Scorch Trials
+- Death Cure
+- Rough Riders: Part 1
+- Divergent
+- The Greatest Showman
+- Clue
+- Fast and Furious 7
+- V for Vendetta
+- Ferris Beuller's Day Off
+- Shazam
+- Harry Potter 1
+- Cat in the Hat
+- Harry Potter 2
+- Harry Potter 3
+- Harry Potter 4
+- Elf
+- Harry Potter 5
+- Harry Potter 6
+- Harry Potter 7 Part 1
+- Downton Abbey
+- Harry Potter 7 Part 2
+- The Ghost and Mr. Chicken
+- Sixth Sense
+- Alien
+- Moneyball
+- Aliens
+- Yesterday
+- A Christmas Story
+- Klaus
+- Knives Out
+- Home Alone
+- The Princess Switch
+- Miracle on 34th Street (1947)
+- Elf
+- Downton Abbey
+- Father of the Bride

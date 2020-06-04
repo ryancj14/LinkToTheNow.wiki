@@ -9,16 +9,16 @@ Clicking on the following links will take you to my Immerse Notes, Projects, and
 - My Immerse Summary 
 
 My Life and Adventures:
-Ages | Place
----  | ---
-Born | Utah
-0-3  | Maryland
-4-9  | Washington
-10-12| Georgia
-13-15| Germany
-16-18| Colorado
-19-20| Albania and Kosovo
-20-21| Utah
+Ages | Place | Adventures
+---  | --- | ---
+Born | Utah | 
+0-3  | Maryland | 
+4-8  | Washington | 
+9-11 | Georgia | 
+12-14| Germany | 
+15-17| Colorado | 
+18-19| Albania and Kosovo | 
+20-21| Utah | 
 
 My various entertainment interests:
 - Movies and TV Shows

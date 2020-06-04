@@ -1,11 +1,19 @@
 #### Strings
 ```python
 astring = "Hello world!"
-print("single quotes are ' '")
+print(astring)
+print('wazzup')
+print("double quotes work too")
+print("single quotes within double show ' ', and vice versa")
+print('but you have to do this: \' for a single quote to work within another single quote')
 print(len(astring))
 ```
 ```
-single quotes are ' '
+Hello World!
+wazzup
+double quotes work too
+single quotes within double show ' ', and vice versa
+but you have to do this: ' for a single quote to work within another single quote
 12
 ```
 ***
@@ -181,3 +189,160 @@ Essentially, self should be in every method definition within a class.
 Self is a convention and not a real python keyword
 self is a parameter in the function and the user can use another parameter name in place of it, but it is advisable to use self because it increase the readability of code.
 ***
+### Dictionaries
+```python
+phonebook = {
+   "John" : 938477566,
+   "Jack" : 938377264,
+   "Jill" : 947662781
+}
+phonebook["Ryan"] = 665774839
+print(phonebook)
+phonebook.pop("John")
+for name, number in phonebook.items():
+    print("The phone number of %s is %d" % (name, number))
+```
+```
+{'John': 938477566, 'Ryan': 665774839, 'Jack': 938377264, 'Jill': 947662781}
+The phone number of Ryan is 665774839
+The phone number of Jack is 938377264
+The phone number of Jill is 947662781
+```
+***
+### Numpy Arrays
+
+used to perform computations on each element of an array
+```python
+weight_kg = [81.65, 97.52, 95.25, 92.98, 86.18, 88.45]
+import numpy as np
+np_weight_kg = np.array(weight_kg)
+np_weight_lbs = np_weight_kg * 2.2
+print(np_weight_lbs)
+```
+```
+[ 179.63   214.544  209.55   204.556  189.596  194.59 ]
+```
+***
+### Generators (yield)
+```python
+import random
+
+def lottery():
+    for i in range(3):
+        yield random.randint(1, 151)
+    for i in range(2):
+        yield random.randint(152, 251)
+    yield random.randint(252, 386)
+
+for random_number in lottery():
+    print("And the next party member is number... %d!" %(random_number))
+```
+```
+And the next party member is number... 45!
+And the next party member is number... 107!
+And the next party member is number... 84!
+And the next party member is number... 238!
+And the next party member is number... 249!
+And the next party member is number... 363!
+```
+```python
+def fib():
+    x, y = 1, 1
+    yield x
+    yield y
+    while True:
+        x = x + y
+        yield x
+        y = x + y
+        yield y
+
+import types
+if type(fib()) == types.GeneratorType:
+    print("Good, The fib function is a generator.")
+    counter = 0
+    for n in fib():
+        print(n)
+        counter += 1
+        if counter == 10:
+            break
+```
+```
+Good, The fib function is a generator.
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+```
+***
+### List Comprehension
+```python
+sentence = "the quick brown fox jumps over the lazy dog"
+words = sentence.split()
+word_lengths = [len(word) for word in words if word != "the"]
+print(words)
+print(word_lengths)
+```
+```
+['the', 'quick', 'brown', 'fox', 'jumps', 'over', 'the', 'lazy', 'dog']
+[5, 5, 3, 5, 4, 4, 3]
+```
+```python
+numbers = [34.6, -203.4, 44.9, 68.3, -12.2, 44.6, 12.7]
+newlist = [int(x) for x in numbers if x > 0]
+print(newlist)
+```
+```
+[34, 44, 68, 44, 12]
+```
+***
+### Functions with a variable number of arguments
+```python
+def foo(a, b, c, *extra):
+    return len(extra)
+
+def bar(a, b, c, **extra):
+    if extra.get("magicnumber") == 7:
+        return True
+    else:
+        return False
+
+if foo(1,2,3,4) == 1:
+    print("Good.")
+if foo(1,2,3,4,5) == 2:
+    print("Better.")
+if bar(1,2,3,magicnumber = 6) == False:
+    print("Great.")
+if bar(1,2,3,magicnumber = 7) == True:
+    print("Awesome!")
+```
+```
+Good.
+Better.
+Great.
+Awesome!
+```
+***
+### Sets
+```python
+a = set(["Jake", "John", "Eric"])
+b = set(["John", "Jill"])
+print(a.difference(b)) # a - b
+print(a.union(b)) # a + b
+print(a.intersection(b)) # a & b
+print(a.symmetric_difference(b)) # a | b
+```
+```
+{'Eric', 'Jake'}
+{'John', 'Eric', 'Jill', 'Jake'}
+{'John'}
+{'Eric', 'Jill', 'Jake'}
+```
+***
+### 
+
