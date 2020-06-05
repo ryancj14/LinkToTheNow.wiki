@@ -1,0 +1,34 @@
+### For This Wiki
+
+* After making any changes you are sure you want to keep:
+```
+git add -A  # or git add <file> to update a single file
+git commit -m "message about updated items"
+git push
+```
+
+### Git Commands
+ 
+* git init - initializes an empty git repository
+* git commit - makes a new save of changes made (files must be staged before they can be committed)
+    * -m “\<message>” – gives the commit message
+    * -a – commits snapshot of all the changes at once
+* git status - lists the modified files which are ready to be added to the repository
+* git add \<file> - adds a file (also works with a directory) to the index
+* git add -A - adds all files in the directory to the index (that haven’t been added)
+* git pull origin master  - fetches changes from a remote repository to a local one
+* git remote add origin \<link of your central repository> - sets the central repository as the origin
+* git push origin master - pushes your local changes to the remote repository
+* git branch \<name>  	- makes a new branch or moves it somewhere else
+* git checkout \<branch>  - changes the head to a different branch
+    * ~n - points to the *n*th ancestor
+    * ^ - points to the parent
+* git checkout -b [branch_name] - create a new branch and checkout to new branch
+* git merge \<branch_name> - merges the branch specified with the current branch
+* git rebase \<branch_name> - makes the branch appear as a linear sequence
+* git diff - shows file differences which are not yet staged
+* git reset [file] - unstages the file but preserves its contents
+* git rm [file] - deletes the file and stages the deletion
+* git show [commit] - shows the metadata and content changes of the specified commit
+* git branch -d [branch_name] - deletes the branch
+* git branch -m \<old_name> \<new_name> - renames a branch
