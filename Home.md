@@ -2,7 +2,7 @@
 This is where I'm putting my fun stuff and important stuff too. It seems like a good place to keep notes and stay organized.
 
 Clicking on the following links will take you to my Immerse Notes, Projects, and Papers:
-- [SymbiFlow/fpga-tool-perf](Immerse/SymbiFlow/fpga-tool-perf.md)
+- SymbiFlow/fpga-tool-perf
 - Jarvis
 - My Immerse Proposal 2020
 - My Technical Presentation 2020
@@ -22,12 +22,17 @@ Born | Utah |
 
 My various entertainment interests:
 - Movies and TV Shows
+    - The Lord of the Rings
+    - Marvel Cinematic Universe
+    - Disney / Pixar
 - Books
+    - Inheritance Cycle
+    - Cosmere
+    - Wheel of Time
+    - Beyonders
 - Board Games
-- [Nintendo](Entertainment/VideoGames/Nintendo.md)
-
-My current to-do list:
-- [x] Make Home Page
-- [ ] Transfer 2019 info to the various markdown pages
-- [ ] Add sub-bullets for various interests within pages
-
+    - Dominion
+    - 7 Wonders
+- Nintendo
+    - Legend of Zelda
+    - Super Mario

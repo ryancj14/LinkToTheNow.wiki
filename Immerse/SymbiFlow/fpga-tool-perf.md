@@ -31,7 +31,7 @@ Download Process for fpga-tool-perf:
 conda activate
 pip install edalize
 pip install terminaltables
-pip install asciitables
+pip install asciitable
 pip install colorclass
 pip install pandas
 conda deactivate
@@ -231,6 +231,7 @@ For each of these commands:
 ```
 python3 fpgaperf.py --toolchain vpr --project oneblink --board basys3
 python3 fpgaperf.py --toolchain vpr --project oneblink --board arty
+python3 ./fpgaperf.py --toolchain vpr --project baselitex --board arty
 python3 fpgaperf.py --toolchain vpr-fasm2bels --project oneblink --board arty
 ```
 This is the initial output, followed by hundreds of lines of vpr output.
@@ -287,3 +288,18 @@ The tests can be run in two different ways.
       - Project
     - Final statistics results are printed on screen.
     - Example: `./fpgaperf.py --toolchain vpr --project baselitex --board arty`
+***
+### Changes:
+```
+print("Analyzing arguments...")
+print("Listing Toolchains...")
+print("Listing Projects...")
+print("Listing Seedables...")
+print("Checking Environment...")
+print("Continuing...")
+print("Getting Constraints...")
+print("Starting Project...")
+print("Running...")
+print("Printing Stats...")
+print("Writing Metadata...")
+```
