@@ -13,11 +13,12 @@ With the conda environment correctly installed, run the following to activate th
 ```
 source env.sh
 ```
-Place the following at the end of your .bashrc file when you will be using fpga-tool-perf
+Remember to source this before running any python each time you start.
+
+You can place the following at the end of your .bashrc file when you will be using fpga-tool-perf
 ```
 export VIVADO_SETTINGS=${HOME}/Xilinx_2017.2/Vivado/2017.2/settings64.sh
 cd ~/fpga-tool-perf 
-source env.sh 
 
 echo "## in fpga-tool-perf mode ##"
 echo
@@ -44,7 +45,7 @@ python3 fpgaperf.py --toolchain vivado --project oneblink --board arty
 Some things to note:
 * `Writing to build/oneblink_vivado_xc7_a35tcsg324-1_arty_xdc_carry-n`
     * Go to this directory after the run and look at meta.json. This is where the details of the run are recorded in json format.
-* There is no clock information in the printed statistics. This must be a functionality that hasn't been developed yet for the vivado toolchain.
+* There is no clock information in the printed statistics for this project. I'm not entirely sure why that is.
 * It says `Unable to recognize Vivado version` at the end of the run. You can ignore this.
 ***
 PS. I added a few lines of text to the fpgaperf.py file which I found helpful in seeing what is going on. You can add them as well if you would like. The lines I added are as follows and each comes before a function of a similar name or has an obvious placement:
@@ -96,14 +97,22 @@ python3 fpgaperf.py --list-projects
 python3 fpgaperf.py --list-seedable
 python3 fpgaperf.py --check-env --toolchain vpr
 python3 fpgaperf.py --check-env --toolchain vivado
-**This one will return false, because vivado isn't started until an actual run**
+**This one will return `vivado: false`, because vivado isn't started until an actual run**
 ```
+***
 #### *6.*
 
-Now install these to prepare to run exhaust.py:
-```
-```
+##### Running `exhaust.py`
 
+To run a single test:
+```
+python3 exhaust.py --project blinky --toolchain nextpnr
+```
+To test every combination of project, toolchain, and board supported:
+```
+python3 exhaust.py
+```
+There is one issue. I could not get this to work right away. I had to address an error popping up deep within the env/conda directory in a file called pool.py. I added `True, ` to line 245 and now it is running. For some reason, there was an assignment, but it only assigned one of the variables that it listed, and that was the issue. However, I'm not sure if this is the best way to fix it, and I'm not sure how to solve the error for future users, because it is among the downloads in python3.7 and not in the fpga-tool-perf repo itself.
 ***
 PS. I added a few lines of text to the exhaust.py file. You know the drill:
 
@@ -115,21 +124,4 @@ print("\nCollecting Results.....")
 print("\nPrinting Summary.......")
 ```
 ***
-To run a single test:
-```
-python3 exhaust.py --project blinky --toolchain nextpnr
-```
-To test every combination of project, toolchain, and board supported:
-```
-python3 exhaust.py
-```
-There is one issue. I could not get this to work right away. I had to address an error popping up deep within the env/conda directory in a file called pool.py. I added `True, ` to line 245 and now it is running. For some reason, there was an assignment, but it only assigned one of the variables that it listed, and that was the issue.
-
 ***
-***
-
-go to this site:
-
-https://github.com/HackerFoo/nix-symbiflow
-
-if you ever want to try to use symiflow on you laptop.
