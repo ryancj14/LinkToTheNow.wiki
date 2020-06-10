@@ -217,4 +217,5 @@ Then I created a counter.json file within the projects folder, copying the conte
 Test it with vpr and verilog.
 ```
 python3 
+...
 ```
