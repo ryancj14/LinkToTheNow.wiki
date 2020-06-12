@@ -212,7 +212,7 @@
     * || - Perform the or operation.
 
 * while
-```
+```bash
 while [ condition ]
 do
     command1

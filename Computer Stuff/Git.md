@@ -32,3 +32,7 @@ git push
 * git show [commit] - shows the metadata and content changes of the specified commit
 * git branch -d [branch_name] - deletes the branch
 * git branch -m \<old_name> \<new_name> - renames a branch
+
+Git Fetch
+
+* git fetch - 
