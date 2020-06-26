@@ -7,7 +7,13 @@ git commit -m "message about updated items"
 git push
 ```
 
-### Git Commands
+### Other Important Git Functionalities
+Before pushing to a public repository, pull to merge changes made to the repository with yours. Then you can resolve conflicts and push yours. Before pulling, remember to commit your changes so they don't get overwritten by the pull. Just run:
+```
+git commit
+git pull
+```
+### List of Git Commands
  
 * git init - initializes an empty git repository
 * git commit - makes a new save of changes made (files must be staged before they can be committed)

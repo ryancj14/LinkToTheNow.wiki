@@ -168,6 +168,17 @@ When using this, remember to keep the (#link) part lowercase and separate words 
 [Right here](#useful-stuff-i've-learned)
 ```
 [Right here](#useful-stuff-i've-learned)
+
+***
+
+### Images
+Images are similar to links to other pages, but with an `!` in front.
+
+```
+![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell)
+```
+![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell)
+
 ***
 
 To work with Markdown from within VS Code, download the `Github Markdown Preview` Extension. 

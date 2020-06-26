@@ -1,3 +1,4 @@
+**My 2019 Movies, by category:**
 ### MCU
 - Ironman
 - The Incredible Hulk
@@ -151,3 +152,42 @@
 - Elf
 - Downton Abbey
 - Father of the Bride
+
+***
+
+### Best New Movies of 2019
+1. Avengers: Endgame
+2. Star Wars: Rise of Skywalker
+3. Frozen 2
+4. Captain Marvel
+5. Spiderman: Far from Home
+6. Knives Out
+7. 1917
+8. Jumanji: The Next Level
+9. Little Women
+10. Just Mercy
+
+***
+
+### My Movie Buddies
+1. **Charlie** (79)
+2. **Spencer** (70)
+3. **Michael** (64)
+4. **Carson** (42)
+5. **Katie** (35)
+6. **Annie** (35)
+7. **Brynn** (32)
+8. **Hayden** (29)
+9. **Abbey** (28)
+10. **Trevor** (26)
+
+***
+
+### Best Movie Experiences This Year 
+1. Full MCU Marathon leading up to Endgame's Release with the group called *Cali*, otherwise known as *D212 and the Seven Sisters* (with guest appearances from Nick and Connor) from the 18th of February through the 16th of April, with Endgame coming out on the 26th of April. We watched each entry of the MCU together and in order, and were sadly seperated for the great finale in theaters. I saw Endgame with my family in theaters, and cried multiple times during the showing. It was just incredible, and such a well-done movie. 
+
+Here is the full list of those involved in the marathon: 
+
+Spencer, Charlie, Annie, Brynn, Abbey, Michael, Katie, Carson, Claire, Dallie, Daylee, Nick, Connor, Trevor, Ashley
+
+2. 

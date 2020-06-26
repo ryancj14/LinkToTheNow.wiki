@@ -1,12 +1,7 @@
 # Welcome to the Ryan Johnson Wiki!
 This is where I'm putting my fun stuff and important stuff too. It seems like a good place to keep notes and stay organized.
 
-Clicking on the following links will take you to my Immerse Notes, Projects, and Papers:
-- SymbiFlow/fpga-tool-perf
-- Jarvis
-- My Immerse Proposal 2020
-- My Technical Presentation 2020
-- My Immerse Summary 
+Go [here](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerStuff/ComputerLinks) for all of my Computer Stuff (Tutorials and Notes on everything from [Bash](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerStuff/Bash) to [VS Code](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerStuff/VS_Code))
 
 My Life and Adventures:
 Ages | Place | Adventures
@@ -21,18 +16,19 @@ Born | Utah |
 20-21| Utah | 
 
 My various entertainment interests:
-- Movies and TV Shows
+- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/Movies/Movies2020) and [TV Shows]()
     - The Lord of the Rings
     - Marvel Cinematic Universe
     - Disney / Pixar
-- Books
+- [Books]()
     - Inheritance Cycle
     - Cosmere
     - Wheel of Time
     - Beyonders
-- Board Games
+- [Board Games]()
     - Dominion
     - 7 Wonders
-- Nintendo
+- [Nintendo]()
     - Legend of Zelda
     - Super Mario
+
