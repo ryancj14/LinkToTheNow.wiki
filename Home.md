@@ -1,25 +1,35 @@
 # Welcome to the Ryan Johnson Wiki!
 This is where I'm putting my fun stuff and important stuff too. It seems like a good place to keep notes and stay organized.
 
-Go [here](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerStuff/ComputerLinks) for all of my Computer Stuff (Tutorials and Notes on everything from [Bash](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerStuff/Bash) to [VS Code](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerStuff/VS_Code))
+Go [here](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerLinks) for all of my Computer Stuff (Tutorials and Notes on everything from [Bash](https://github.com/ryancj14/LinkToTheNow/wiki/Bash) to [VS Code](https://github.com/ryancj14/LinkToTheNow/wiki/VS_Code))
+
+My Family:
+- Christopher Shane Johnson ()
+- Lisa Walton ()
+1. Ryan Christopher Johnson (1998)
+2. Katie Johnson (2000)
+3. Emily Johnson ()
+4. Megan Johnson ()
+5. Luke Delmar Johnson ()
+6. Matthew David Johnson ()
 
 My Life and Adventures:
 Ages | Place | Adventures
 ---  | --- | ---
 Born | Utah | 
-0-3  | Maryland | 
-4-8  | Washington | 
-9-11 | Georgia | 
-12-14| Germany | 
-15-17| Colorado | 
-18-19| Albania and Kosovo | 
-20-21| Utah | 
+0-3  | Maryland | Katie is born
+4-8  | Washington | Emily and Megan are born
+9-11 | Georgia | Luke and Matthew are born
+12-14| Germany | Travels around Europe
+15-17| Colorado | Pine Creek High School
+18-19| Albania and Kosovo | Adriatic South Mission
+20-22| Utah | Brigham Young University
 
 My various entertainment interests:
-- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/Movies/Movies2020) and [TV Shows]()
-    - The Lord of the Rings
-    - Marvel Cinematic Universe
-    - Disney / Pixar
+- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/Movies2020) and [TV Shows]()
+    - [The Lord of the Rings]()
+    - [Marvel Cinematic Universe]()
+    - [Disney]() / [Pixar]()
 - [Books]()
     - Inheritance Cycle
     - Cosmere
@@ -32,3 +42,4 @@ My various entertainment interests:
     - Legend of Zelda
     - Super Mario
 
+Also, check out my extensive notes on [fpga-tool-perf](https://github.com/ryancj14/LinkToTheNow/wiki/fpga-tool-perf) and [conda](https://github.com/ryancj14/LinkToTheNow/wiki/Conda) from my Summer in the immerse program.

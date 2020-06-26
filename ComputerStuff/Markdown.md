@@ -177,7 +177,7 @@ Images are similar to links to other pages, but with an `!` in front.
 ```
 ![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell)
 ```
-![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell)
+![FunTimes](/LifeImages/LakePowell.jpeg)
 
 ***
 

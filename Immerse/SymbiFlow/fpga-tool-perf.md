@@ -34,11 +34,11 @@ echo
 #### *3.*
 With conda environment activated, run these commands:
 ```
-pip install edalize
-pip install terminaltables
-pip install asciitable
-pip install colorclass
-pip install pandas
+conda install edalize
+conda install terminaltables
+conda install asciitable
+conda install colorclass
+conda install pandas
 ```
 ***
 #### *4.*
@@ -102,7 +102,8 @@ python3 fpgaperf.py --list-projects
 python3 fpgaperf.py --list-seedable
 python3 fpgaperf.py --check-env --toolchain vpr
 python3 fpgaperf.py --check-env --toolchain vivado
-## This one will return false, because vivado isn't started until an actual run ##
+## This one will return "vivado: false", because 
+## vivado isn't started until an actual run
 ```
 #### *6.*
 To run a single test:
@@ -126,20 +127,7 @@ print("\nPrinting Summary Table...")
 ```
 ***
 
-The other `exhaust.py` issue that I haven't solved takes place during the `Printing Summary Table...` Step.
-
-#### *7.*
-When you have made changes to files, you can use `test_all.py` to make sure everything is still functional.
-
-```
-cd ~/fpga-tool-perf/test
-python3 test_all.py
-```
-This hasn't worked for me yet, but I'll update this page once I've had time to debug it.
-
-***
-***
-***
+One thing to keep in mind with `exhaust.py` is that it only works if there are no other builds (from `fpgaperf.py` for example) in the same directory as the `exhaust.py` builds.
 
 # fpga-tool-perf comparison examples
 
@@ -499,23 +487,46 @@ NameError: name 'have_exec' is not defined
 
 ***
 
-# Current Errors
+
 
 `Exhaust.py` (test-running each combination of project, toolchain, and board) is not working. 
 
 I modified the `pool.py` file deep in the file structure. This was the error I was getting: 
+```
 File "/home/student/fpga-tool-perf/env/conda/envs/fpga-tool-perf-env/lib/python3.7/multiprocessing/pool.py", line 748, in next
     raise value
 IndexError: tuple index out of range
+```
 I don't know why the python3.7 directory would be causing the issue. 
 
-Another error has come up that I still need to debug
+Now an error comes up at the very end of the run, during the `Printing Summary Table...` step.
+
+```
+100%|██████████████████████████████████████████████████████████████████████| 41/41 [1:37:28<00:00, 142.64s/test]
+
+Printing Summary Table...
+Traceback (most recent call last):
+  File "exhaust.py", line 158, in <module>
+    main()
+  File "exhaust.py", line 150, in main
+    result = print_summary_table(args.out_prefix, args.build_type, args.build)
+  File "exhaust.py", line 49, in print_summary_table
+    row = list((re.match(pattern, build)).groups())
+AttributeError: 'NoneType' object has no attribute 'groups'
+```
+
+**Solution**: The table has trouble parsing through the names of runs. Turns out the fix is to make sure that there are no other builds (like from `fpgaperf.py`) in the folder where `exhaust.py` is writing its builds to.
+
+I actually changed the default for the argument `--out-prefix` to `build/_exhaust-runs` instead of just build. I think this completely solves the problem. I will try to push this change up to fpga-tool-perf.
 
 ***
 
 `test_all.py` is not working.
 
-It looks like the problem here is an import: `from utils import Timed` 
+**Solution**: `test_all.py` is not needed. `Exhaust.py` essentially tests all builds.
 
+# Current Errors
 
-
+```
+python3 fpgaperf.py --toolchain vpr-fasm2bels --project oneblink --board basys3
+```

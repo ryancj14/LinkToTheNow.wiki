@@ -2,4 +2,4 @@
 
 * [Computer](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerLinks)
 
-* [Entertainment](https://github.com/ryancj14/LinkToTheNow/wiki/MoviesOverview)
+* [Entertainment](https://github.com/ryancj14/LinkToTheNow/wiki/EntertainmentHome)

@@ -1,6 +1,6 @@
 # Mac Stuff
 
-## Finder
+### Finder
 
 SHIFT+COMMAND+H – opens the Home directory in finder
 
@@ -8,11 +8,15 @@ When in the Home directory, click File > Add to Sidebar, to make it available fr
 
 ***
 
+### Updating
+
 My mac seems to have a problem updating. If it doesn't work, make sure you have enought space for it first and then if it still doesn't work (restarts but doesn't install), you can try this:
 
 ...  (Actually haven't found a solution yet)
 
 ***
+
+### Moving Windows Between Desktops
 
 When you swipe up to see all your open windows, you can drag a window to the top to move it into another desktop.
 
@@ -20,7 +24,20 @@ Then use (three or) four fingers to swipe between desktops.
 
 ***
 
+### Swiping Shortcuts
+
+There are actually lots of swiping shortcuts that I like and that I've become used to, so these are my checked options in Settings:
+
+![macstuff-1](/Images/MacStuff-1.png)
+![macstuff-2](/Images/MacStuff-2.png)
+
+***
+
+### Seeing hidden folders in Finder
+
 Within Finder, use `command`+`shift`+`.` to be able to view hidden folders and files.
+
+Usually you only need to interact with hidden files from the terminal (using `ls -a` to see all files) but if you do need them from Finder, that is how. Then you can use that same shortcut to hide them again.
 
 ***
 
@@ -45,10 +62,12 @@ While using Photoshop, it told me there isn't enough scratch space on my compute
 1. Open Finder
 2. You may need to do `command`+`shift`+`.` from the home directory before following the rest of these steps.
 2. Click `Go` from the menu at the top.
-3. Hold down the `option/alt` key to reveal a hidden option: Library.
-![Library](https://github.com/ryancj14/LinkToTheNow/wiki/Images/Option=>Library.png)
+3. Hold down the `option/alt` key to reveal the hidden Library option.
+
+![Library](/Images/MacStuff-3.png)
+
 4. Click on Library
-5. ... On second thought, it didn't work.
+5. ... On second thought, it didn't work. But there are lots of cache files in there that could possibly be cleared if needed.
 
 ***
 ## My Custom Commands

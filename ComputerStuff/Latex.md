@@ -3,3 +3,6 @@ Latex is like Markdown, but for writing papers. The text is automatically format
 ***
 
 In VS Code, install the Extension called *LaTeX Workshop* to see pdf previews for the latex files.
+
+![latex-1](/Images/Latex-1.png)
+![latex-2](/Images/Latex-2.png)

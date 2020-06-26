@@ -20,25 +20,25 @@ and type in `y` whenever it says `Fix<y>?`
 ### The network wasn’t working - Solution:
 Go to Mac’s system settings > Network to see what the current IP address is.
 
-![linux-1](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-1.png)
+![linux-1](/Images/linux-1.png)
 
-![linux-2](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-2.png)
+![linux-2](/Images/linux-2.png)
 
 Go into the VM settings > Network > Options (bottom right corner) 
 
-![linux-3](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-3.png)
+![linux-3](/Images/linux-3.png)
 
-![linux-4](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-4.png)
+![linux-4](/Images/linux-4.png)
 
  Go to the IPv4 Settings tab and make sure that both the gateway and DNS Servers info matches the mac’s IP address. If not, change it. Also, make sure the address matches the ip addr given when you query ip addr in the vm terminal. (I think. If the command isn’t working, then you are out of luck, I guess...)
 
- ![linux-5](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-5.png)
+ ![linux-5](/Images/linux-5.png)
 
 Also, go to the setting of the virtual machine (from VMware Fusion itself) and make sure that under ‘Network Adapter’, the option ‘Share with my Mac’ is the one checked.
  
- ![linux-6](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-6.png)
+ ![linux-6](/Images/linux-6.png)
 
- ![linux-7](https://github.com/ryancj14/LinkToTheNow/wiki/Images/linux-7.png)
+ ![linux-7](/Images/linux-7.png)
  
  ***
 
