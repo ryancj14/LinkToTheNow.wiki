@@ -28,8 +28,8 @@ Then use (three or) four fingers to swipe between desktops.
 
 There are actually lots of swiping shortcuts that I like and that I've become used to, so these are my checked options in Settings:
 
-![macstuff-1](/Images/MacStuff-1.png)
-![macstuff-2](/Images/MacStuff-2.png)
+![macstuff-1](https://github.com/ryancj14/LinkToTheNow/wiki/Images/MacStuff-1.png)
+![macstuff-2](https://github.com/ryancj14/LinkToTheNow/wiki/Images/MacStuff-2.png)
 
 ***
 
@@ -64,7 +64,7 @@ While using Photoshop, it told me there isn't enough scratch space on my compute
 2. Click `Go` from the menu at the top.
 3. Hold down the `option/alt` key to reveal the hidden Library option.
 
-![Library](/Images/MacStuff-3.png)
+![Library](https://github.com/ryancj14/LinkToTheNow/wiki/Images/MacStuff-3.png)
 
 4. Click on Library
 5. ... On second thought, it didn't work. But there are lots of cache files in there that could possibly be cleared if needed.

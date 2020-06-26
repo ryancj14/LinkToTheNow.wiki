@@ -175,9 +175,9 @@ When using this, remember to keep the (#link) part lowercase and separate words 
 Images are similar to links to other pages, but with an `!` in front.
 
 ```
-![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell)
+![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell.jpeg)
 ```
-![FunTimes](/LifeImages/LakePowell.jpeg)
+![FunTimes](https://github.com/ryancj14/LinkToTheNow/wiki/LifeImages/LakePowell.jpeg)
 
 ***
 
