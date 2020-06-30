@@ -26,7 +26,7 @@ Born | Utah |
 20-22| Utah | Brigham Young University
 
 My various entertainment interests:
-- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/Movies2020) and [TV Shows]()
+- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/MoviesOverview) and [TV Shows]()
     - [The Lord of the Rings]()
     - [Marvel Cinematic Universe]()
     - [Disney]() / [Pixar]()

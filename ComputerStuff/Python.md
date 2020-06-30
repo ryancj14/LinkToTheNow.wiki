@@ -344,5 +344,80 @@ print(a.symmetric_difference(b)) # a | b
 {'Eric', 'Jill', 'Jake'}
 ```
 ***
-### 
+### Logging
 
+You have to `import logging` before you can use this, but it is just super handy. Throughout your code, you can print messages of different levels, namely DEBUG, INFO, WARNING, ERROR, and CRITICAL. Then, just by specifying which level you want at the beginning of your run you can get the appropriate printed responses to your program.
+```
+import logging
+logging.basicConfig(format='%(levelname)s:%(message)s', level=logging.DEBUG)
+logging.debug('This message should appear on the console')
+logging.info('So should this')
+logging.warning('And this, too')
+```
+When `level=logging.WARNING`, then WARNING, ERROR, and CRITICAL logs will be printed, but during a `level=logging.DEBUG` run, then all logs will be printed. 
+
+This can be nice to implement alongside a `--verbose` functionality.
+
+***
+
+### Argparse
+When you use argparse, you can set arguments that can be specified by the user, and then parse them into variables. It's pretty handy. I'll just put here an example from `fpga-tool-perf`. 
+```
+def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description=
+        'Analyze FPGA tool performance (MHz, resources, runtime, etc)'
+    )
+
+    parser.add_argument('--verbose', action='store_true', help='')
+    parser.add_argument('--overwrite', action='store_true', help='')
+    parser.add_argument('--board', default=None, help='Target board')
+    parser.add_argument(
+        '--params_file', default=None, help='Use custom tool parameters'
+    )
+    parser.add_argument(
+        '--params_string', default=None, help='Use custom tool parameters'
+    )
+    parser.add_argument(
+        '--strategy', default=None, help='Optimization strategy'
+    )
+    add_bool_arg(
+        parser,
+        '--carry',
+        default=None,
+        help='Force carry / no carry (default: use tool default)'
+    )
+    parser.add_argument(
+        '--toolchain', help='Tools to use', choices=get_toolchains()
+    )
+    parser.add_argument('--list-toolchains', action='store_true', help='')
+    parser.add_argument(
+        '--project', help='Source code to run on', choices=get_projects()
+    )
+    parser.add_argument('--list-projects', action='store_true', help='')
+    parser.add_argument(
+        '--seed',
+        default=None,
+        help='31 bit seed number to use, possibly directly mapped to PnR tool'
+    )
+    parser.add_argument('--list-seedable', action='store_true', help='')
+    parser.add_argument(
+        '--check-env',
+        action='store_true',
+        help='Check if environment is present'
+    )
+    parser.add_argument('--out-dir', default=None, help='Output directory')
+    parser.add_argument(
+        '--out-prefix',
+        default=None,
+        help='Auto named directory prefix (default: build)'
+    )
+    parser.add_argument('--build', default=None, help='Build number')
+    parser.add_argument('--build_type', default=None, help='Build type')
+    args = parser.parse_args()
+    if args.verbose:
+        logging.basicConfig(format='%(message)s', level=logging.DEBUG)
+```
+There is also automatically a -h (help) option that prints all of the argument options and descriptions for the user.

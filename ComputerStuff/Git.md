@@ -39,6 +39,27 @@ git pull
 * git branch -d [branch_name] - deletes the branch
 * git branch -m \<old_name> \<new_name> - renames a branch
 
-Git Fetch
+## .gitconfig file
+```
+# This is Git's per-user configuration file.
+[user]
+	name = Ryan Johnson
+	email = ryancj14@gmail.com
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[alias]
+    co = checkout
+    ci = commit
+    cm = commit -s
+    pl = pull -S
+    br = branch
+    st = status
+    unstage = reset HEAD --\n
+    last = log -1 HEAD
+    lg = log --all --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+	fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
+```
 
-* git fetch - 
