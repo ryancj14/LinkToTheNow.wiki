@@ -38,7 +38,14 @@ git pull
 * git show [commit] - shows the metadata and content changes of the specified commit
 * git branch -d [branch_name] - deletes the branch
 * git branch -m \<old_name> \<new_name> - renames a branch
-
+***
+What I did to add a certain commit from @acomodi at his direction:
+```
+git remote add antmicro https://github.com/antmicro/fpga-tool-perf.git
+git fetch antmicro
+git cherry-pick 5318926a9e87d7e7498b5d9b8435736277fcdd32
+```
+***
 ## .gitconfig file
 ```
 # This is Git's per-user configuration file.

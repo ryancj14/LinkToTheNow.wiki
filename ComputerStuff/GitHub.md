@@ -1,4 +1,4 @@
-How to submit a PR (Pull Request)
+## How to submit a PR (Pull Request)
 
 **1.** Go to the repository you would like to contibute to and click the Fork button in the top right corner.
 
@@ -15,3 +15,5 @@ How to submit a PR (Pull Request)
 ![GitHub-3](https://github.com/ryancj14/LinkToTheNow/wiki/Images/GitHub-3.png)
 
 **5.** Finally, work with the repository members to clear up any issues and once the pull is accepted, it will be merged. Happy day.
+
+## How to create an issue
