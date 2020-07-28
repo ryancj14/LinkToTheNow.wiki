@@ -88,6 +88,7 @@
 9. **Claire** (12)
 10. **Matthew**	(11)
 
+Parents, Siblings, Roommates (2/5), and Claire
 ***
 
 ### Best Movie Experiences This Year 
@@ -100,7 +101,7 @@
     - Avengers: Infinity War
     - Antman and the Wasp
 
-I had been looking forward to this for a very long time, and I loved each of these movies!
+I had been looking forward to this for a very long time, and I loved each of these movies so so much!
 
 2. Watching movies in D212 with Hayden, Michael, Katie, Claire, and others:
     - Jumanji: Into the Jungle
@@ -118,5 +119,3 @@ It was really great to get to know my roommates and bond with them in many ways,
     - Mary Poppins Returns
 
 Both very fun to watch as a family and in theaters.
-
-(*insert image of us at the theater)

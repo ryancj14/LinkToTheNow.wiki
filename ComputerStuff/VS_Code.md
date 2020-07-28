@@ -31,3 +31,7 @@ If you choose to write your own programs, you will want to put . at the start of
 export CLASSPATH=.:$CLASSPATH
 (or modify the original statement in the .bashrc to include . as well).
 You can then write them anywhere and compile them, and if they are in the current directory they will run.
+
+***
+
+When you open up a file in VS Code that you don't want to be closed automatically, right click on the tab and click `Keep Open`. That was really helpful to learn because files just kept getting closed and replaced in the tab by new files I would open, which in that case I didn't want.

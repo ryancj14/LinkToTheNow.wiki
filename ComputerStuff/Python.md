@@ -421,3 +421,116 @@ def main():
         logging.basicConfig(format='%(message)s', level=logging.DEBUG)
 ```
 There is also automatically a -h (help) option that prints all of the argument options and descriptions for the user.
+
+***
+
+### With
+```
+def run(self):
+    with Timed(self, 'total'):
+        ...
+```
+`with` has a very useful little function. Whatever class you assign to it (Timed in the above example) has an `__enter__` function and an `__exit__` function, that are executed when the with block starts and ends (see the example below). Pretty handy, especially in the example from `fpga-tool-perf`, where it saves the time when a certain named process starts and then when it ends, it subtracts that from the current time to give you the runtime of that section of code and save it. Super cool! 
+```
+class Timed:
+    def __init__(self, t, name):
+        self.t = t
+        self.name = name
+        self.start = None
+
+    def __enter__(self):
+        self.start = time.time()
+
+    def __exit__(self, type, value, traceback):
+        end = time.time()
+        self.t.add_runtime(self.name, end - self.start)
+```
+P.S. Every class has an `__init__` function.
+
+Also you could have the `__enter__` function give a return value and add `as <variable_name>` to the end of your with statement.
+```
+with Timed(self, 'total') as start:
+    ...
+```
+```
+def __enter__(self):
+    self.start = time.time()
+    return self.start
+```
+
+Here is an online explanation that may help explain more:
+>A high-level explanation of the context management protocol is:
+>- The expression is evaluated and should result in an object called a "context manager". The context manager must have `__enter__()` and `__exit__()` methods.
+>- The context manager's `__enter__()` method is called. The value returned is assigned to VAR. If no 'as VAR' clause is present, the value is simply discarded.
+>- The code in BLOCK is executed.
+>- If BLOCK raises an exception, the `__exit__(type, value, traceback)` is called with the exception details, the same values returned by sys.exc_info(). The method's return value controls whether the exception is re-raised: any false value re-raises the exception, and True will result in suppressing it. You'll only rarely want to suppress the exception, because if you do the author of the code containing the 'with' statement will never realize anything went wrong.
+>- If BLOCK didn't raise an exception, the `__exit__()` method is still called, but type, value, and traceback are all None.
+
+***
+
+### Inheritance
+
+Any class can be a parent class, and the syntax is the same. Then to make a child class, make a class and include the parent class in parentheses:
+```
+class Student(Person):
+  def __init__(self, fname, lname, year):
+    super().__init__(fname, lname)
+    self.graduationyear = year
+```
+In the above example, `Student` is a child of the parent class `Person`. Below is an example from `fpga-tool-perf`:
+```
+class VPR(Toolchain):
+    '''VPR using Yosys for synthesis'''
+
+    def __init__(self, rootdir):
+        Toolchain.__init__(self, rootdir)
+        self.toolchain = 'vpr'
+        self.files = []
+        self.fasm2bels = False
+        self.dbroot = None
+```
+If you add a method in the child class with the same name as a function in the parent class, the inheritance of the parent method will be overridden.
+
+***
+
+### Modules
+
+Importing modules is frequently done and important. Just importing the module name will give you access to the module, but you still need to use the name before acessing any of its functions or variables. 
+```
+import mod
+mod.do_thing()
+```
+You can import and assign your own name to the module.
+```
+import mod as m
+m.do_thing()
+```
+You can import any number of functions directly from a given module.
+```
+from mod import do_thing
+do_thing()
+```
+You can also assign your own name to functions
+```
+from mod import do_thing as do_this
+do_this()
+```
+To see what is contained in an imported module run dir().
+```
+import mod
+dir(mod)
+```
+
+***
+
+### Packages
+
+The `__init__.py` files are required to make Python treat directories containing the file as packages. In the simplest case, __init__.py can just be an empty file, but it can also execute initialization code for the package
+
+***
+
+### Function that returns a Function
+```
+funct(1)(2)
+```
+In the above example `funct(1)`, a function with `1` as an argument, **returns** a certain function which is then called with `2` as its argument. So yes, pretty interesting.

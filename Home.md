@@ -15,21 +15,22 @@ My Family:
 
 My Life and Adventures:
 Ages | Place | Adventures
----  | --- | ---
-0 | Utah | I was Born
+---  | ---   | ---
+0    | Utah  | I was Born
 0-3  | Maryland | Katie is born
 4-8  | Washington | Emily and Megan are born
 9-11 | Georgia | Luke and Matthew are born
 12-14| Germany | Travels Around Europe
 15-17| Colorado | Pine Creek High School
 18-19| Albania and Kosovo | Adriatic South Mission
-20-22| Utah | Brigham Young University
+20-22| Utah  | Brigham Young University
 
 My various entertainment interests:
-- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/MoviesOverview) and [TV Shows]()
-    - [The Lord of the Rings]()
-    - [Marvel Cinematic Universe]()
-    - [Disney]() / [Pixar]()
+- [Movies](https://github.com/ryancj14/LinkToTheNow/wiki/MoviesOverview) and [TV Shows](https://github.com/ryancj14/LinkToTheNow/wiki/TVOverview)
+    - [The Lord of the Rings](https://github.com/ryancj14/LinkToTheNow/wiki/LotR)
+    - [Marvel Cinematic Universe](https://github.com/ryancj14/LinkToTheNow/wiki/MCU)
+    - [Disney](https://github.com/ryancj14/LinkToTheNow/wiki/Disney) / [Pixar](https://github.com/ryancj14/LinkToTheNow/wiki/Pixar)
+    - [Star Wars](https://github.com/ryancj14/LinkToTheNow/wiki/SW)
 - [Books]()
     - Inheritance Cycle
     - Cosmere
@@ -38,7 +39,7 @@ My various entertainment interests:
 - [Board Games]()
     - Dominion
     - 7 Wonders
-- [Nintendo]()
+- [Nintendo](https://github.com/ryancj14/LinkToTheNow/wiki/NintendoOverview)
     - Legend of Zelda
     - Super Mario
 

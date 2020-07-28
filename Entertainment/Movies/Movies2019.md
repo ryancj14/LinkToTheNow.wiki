@@ -181,13 +181,35 @@
 9. **Abbey** (28)
 10. **Trevor** (26)
 
+Katie, Roommates (including Trevor), and Annie, Brynn, and Abbey
 ***
 
 ### Best Movie Experiences This Year 
-1. Full MCU Marathon leading up to Endgame's Release with the group called *Cali*, otherwise known as *D212 and the Seven Sisters* (with guest appearances from Nick and Connor) from the 18th of February through the 16th of April, with Endgame coming out on the 26th of April. We watched each entry of the MCU together and in order, and were sadly seperated for the great finale in theaters. I saw Endgame with my family in theaters, and cried multiple times during the showing. It was just incredible, and such a well-done movie. 
+1. **Full MCU Marathon** leading up to Endgame's Release with the group called *Cali*, otherwise known as *D212 and the Seven Sisters* (with guest appearances from Nick and Connor) from the 18th of February through the 16th of April, with Endgame coming out on the 26th of April. We watched each entry of the MCU together and in order, and were sadly seperated for the great finale in theaters. I saw Endgame with my family in theaters, and cried multiple times during the showing. It was just incredible, and such a well-done conclusion. As we watched and discussed each movie, I wrote a summary on almost every one, detailing what I loved about it. Ah, good times.
 
-Here is the full list of those involved in the marathon: 
+>>Here is the full list of those involved in the marathon: 
+>>
+>>Spencer, Charlie, Annie, Brynn, Abbey, Michael, Katie, Carson, Claire, Dallie, Daylee, Nick, Connor, Trevor, Ashley
+>>
+>>On my 22nd birthday (2020), my roommates went around and shared their favorite memories with me. Spencer shared how he remembers after every single movie in our MCU marathon, we would check off the movie on our chart and then just stand there talking about it and our excitement and speculation for Endgame, for maybe an hour... every time. That was so fun. Brinnley brought up a time that I asked her if she wanted some hot chocolate and I just made some for her, and not anyone else. Fun to hear other's memories of great times together. 
 
-Spencer, Charlie, Annie, Brynn, Abbey, Michael, Katie, Carson, Claire, Dallie, Daylee, Nick, Connor, Trevor, Ashley
+2. Bourne and Rocky marathons with Charlie. We had so much fun with those, especially with our free time during the summer. Charlie and I watched *Rocky*, went on hikes with the Spring Crew (*Ryan, Charlie, Trevor, Ashley, Spencer*), binged the first two seasons of *24*, saw the live-action Lion King in theaters, and won two Softball intramural championships. It was a great summer.
 
-2. 
+3. Harry Potter, Hobbit, and Star Wars marathons with all my roommates. Once again, watching a series leading up to a huge finale, this one being Star Wars: Rise of Skywalker. Harry Potter is Carson's favorite series, and I really enjoyed watching the Hobbit with everyone, even though I had just watched it on my own over the summer too.
+
+3. Movies in Theaters:
+    - Wreck it Ralph 2
+    - Spiderman: Into the Spiderverse 
+    - Glass
+    - The Lego Movie 2
+    - Captain Marvel (with Katie and Annie -- best time ever)
+    - Captain Marvel
+    - Avengers: Endgame (!!!)
+    - Avengers: Endgame
+    - Detective Pikachu (w/ Brian)
+    - Toy Story 4 (Touching and fantastic movie. All of my sisters cried.)
+    - Spiderman: Far from Home
+    - The Lion King (2019) (w/ Charlie, Trevor, and Kate)
+    - Downton Abbey
+    - The Rise of Skywalker (!!!)
+    - Knives Out

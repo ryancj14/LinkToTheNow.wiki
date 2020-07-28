@@ -7,10 +7,12 @@ git commit -m "message about updated items"
 git push
 ```
 
+Use `git status` to make sure you have the right files ready to be commited
+
 ### Other Important Git Functionalities
 Before pushing to a public repository, pull to merge changes made to the repository with yours. Then you can resolve conflicts and push yours. Before pulling, remember to commit your changes so they don't get overwritten by the pull. Just run:
 ```
-git commit
+git cm
 git pull
 ```
 ### List of Git Commands
@@ -46,6 +48,11 @@ git fetch antmicro
 git cherry-pick 5318926a9e87d7e7498b5d9b8435736277fcdd32
 ```
 ***
+If an error comes up that the project has unrelated histories, then you can use this, but make sure you pulling from the right spot. You may have to resolve any differences manually.
+```
+git pull --allow-unrelated-histories
+```
+***
 ## .gitconfig file
 ```
 # This is Git's per-user configuration file.
@@ -69,4 +76,24 @@ git cherry-pick 5318926a9e87d7e7498b5d9b8435736277fcdd32
     lg = log --all --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
 	fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
 ```
+***
 
+Instructions for updating your forked repo branch with the most recent master from the main.
+So, what I usually do is the following:
+1. (first time only) git remote add symbiflow https://github.com/SymbiFlow/fpga-tool-perf.git
+2. git fetch symbiflow
+3. git checkout master
+4. git pull symbiflow master
+5. git push origin master (this way your master is up to date with the upstream master)
+6. git checkout <branch>
+7. git rebase master (+ solve confilcts if there are some)
+8. git push --force origin <branch>
+
+***
+Can you also squash the commits of your branches and push force?
+This can be done by doing:
+1. git checkout <branch>
+1. git rebase -i <master-commit-hash>
+2. Change the type of change you want to do to s for all the commits but the first
+3. Update the commit message
+4. git push --force origin <branch>

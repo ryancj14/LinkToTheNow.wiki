@@ -18,6 +18,8 @@ and type in `y` whenever it says `Fix<y>?`
 ***
 
 ### The network wasn’t working - Solution:
+First, restart the virtual machine and see if that fixes it.
+
 Go to Mac’s system settings > Network to see what the current IP address is.
 
 ![linux-1](https://github.com/ryancj14/LinkToTheNow/wiki/Images/Linux-1.png)
@@ -44,3 +46,17 @@ Also, go to the setting of the virtual machine (from VMware Fusion itself) and m
 
 Use ‘hostname -I’ command to see IP address within the virtual machine.
  
+***
+
+In the `vi` editor, my arrow keys were printing letters. I used `sudo apt-get install vim` and then it stopped doing that.
+
+But I think this is actually the better answer:
+
+To disable printing letters on pressing arrows in edit mode you can do following
+```
+vi $HOME/.exrc 
+```
+(create file if it does not exist) and then add line `set nocompatible` to it and save.
+
+***
+
