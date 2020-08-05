@@ -22,6 +22,7 @@ My Extensions
 
 My changed settings: (Use `Command`+`,` to get there)
 * Set `Terminal Scrollback` to `100000`, to allow for more lines to be kept in the terminal buffer.
+* Check `Git: Always Sign Off`, to make every commit automatically signed off.
 
 ***
 
