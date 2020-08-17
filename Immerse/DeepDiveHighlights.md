@@ -1,4 +1,4 @@
-![ImmerseLogo](Immerse/ImmerseLogo)
+![ImmerseLogo](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/ImmerseLogo.png)
 
 ### Willie Harrison
 Be Moral, Ethical, and Honest (more important than any other goals or achievements)
@@ -29,7 +29,7 @@ Diversity is a big advantage to companies.
 Why Research?
 - to make things better
 - to create something new
-![research-1](Immerse/Research-1)
+![research-1](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Research-1.png)
 
 ### David Pixton
 Consuming research is important
@@ -53,11 +53,11 @@ Important Engineering Skill: The ability to read a lot of stuff without obsessin
 ### Mike Wirthlin
 Networking and Resumes
 
-![networking-1](Immerse/Connections-1)
-![networking-2](Immerse/Connections-2)
-![networking-3](Immerse/Connections-3)
-![networking-4](Immerse/Connections-4)
-![networking-5](Immerse/Connections-5)
+![networking-1](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Networking-1.png)
+![networking-2](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Networking-2.png)
+![networking-3](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Networking-3.png)
+![networking-4](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Networking-4.png)
+![networking-5](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Networking-5.png)
 
 ----------------------------------
 Initially created by Ryan Johnson, August 2020.
