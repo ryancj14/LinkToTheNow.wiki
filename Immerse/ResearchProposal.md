@@ -1,0 +1,13 @@
+## Research and Broader Impact Proposal
+This summer, I joined Immerse working for Dr. Nelson. This paper will detail the projects I will be working on and my goals including what I hope to accomplish. I will also detail my plans regarding the Webpages Broader Impact Group, of which I am a member. In general, I would like to prove myself a diligent student and worker, who is eager to learn and who uses his time wisely to accomplish these goals.
+
+My primary focus in my work this semester will be on the Bitstream Security Project. I will be aiding our sponsor to develop tools and techniques to detect and take out hardware trojans. My role will be to create hardware trojans to imbed into hardware, upon which the sponsor’s proprietary software will be run to try to detect these trojans. This will allow them to test their software and have many different situations in which to detect the trojans. I will be writing python scripts to generate lots of trojans and more software to generate tons of test cases.
+
+As I work through this project, my other big objective is to take in as much as I can of the various scripting and programming languages I’ve begun to learn, such as [bash (command line)](https://github.com/ryancj14/LinkToTheNow/wiki/Bash), [TCL](https://github.com/ryancj14/LinkToTheNow/wiki/TCL), [Python](https://github.com/ryancj14/LinkToTheNow/wiki/Python), Java, and C++, that are obviously vital for this project, and probably any future research in which I participate. I also want to learn more about the research process. I will catalog the things I learn in a way that will be accessible throughout my life and my future research.
+
+I am also a participant in the Webpages Broader Impact group. I was assigned to work on the [Immerse website](https://immerse.byu.edu/) itself, for which I was excited because of the things I can do to improve the site. While I have already done a few things there, I have plans to continue to update the site, especially by updating the current research projects page and fixing any broken links. I will update the ‘Students and Alumni’ and the ‘Publications’ pages to display all current info and accurate links. I would like the IMMERSE site to be useable and helpful to those from both inside and outside the immerse program, who visit it. I also hope to help on other sites, including Dr. Nelson’s faculty site and the Chip Camp website if possible.
+
+In summary, I will develop trojans and test cases that will be a step towards better bitstream security, and I will completely update the Immerse site. I believe that with these myriad projects, I can make a difference in the Immerse program this summer.
+
+----------------------------------
+Initially created by Ryan Johnson, August 2020.

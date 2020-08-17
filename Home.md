@@ -1,6 +1,8 @@
 # Welcome to the Ryan Johnson Wiki!
 This is where I'm putting my fun stuff and important stuff too. It seems like a good place to keep notes and stay organized.
 
+Go [here](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse) for all my work from my summer in the IMMERSE program.
+
 Go [here](https://github.com/ryancj14/LinkToTheNow/wiki/ComputerLinks) for all of my Computer Stuff (Tutorials and Notes on everything from [Bash](https://github.com/ryancj14/LinkToTheNow/wiki/Bash) to [VS Code](https://github.com/ryancj14/LinkToTheNow/wiki/VS_Code))
 
 My Family:
@@ -42,8 +44,6 @@ My various entertainment interests:
 - [Nintendo](https://github.com/ryancj14/LinkToTheNow/wiki/NintendoOverview)
     - Legend of Zelda
     - Super Mario
-
-Also, check out my extensive notes on [fpga-tool-perf](https://github.com/ryancj14/LinkToTheNow/wiki/fpga-tool-perf) and [conda](https://github.com/ryancj14/LinkToTheNow/wiki/Conda) from my Summer in the immerse program.
 
 ----------------------------------
 Initially created by Ryan Johnson, June 2020.

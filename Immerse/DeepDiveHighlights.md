@@ -1,3 +1,5 @@
+![ImmerseLogo](Immerse/ImmerseLogo)
+
 ### Willie Harrison
 Be Moral, Ethical, and Honest (more important than any other goals or achievements)
 
@@ -27,6 +29,7 @@ Diversity is a big advantage to companies.
 Why Research?
 - to make things better
 - to create something new
+![research-1](Immerse/Research-1)
 
 ### David Pixton
 Consuming research is important
@@ -46,6 +49,15 @@ Publish!
 
 ### Don't Know Who
 Important Engineering Skill: The ability to read a lot of stuff without obsessing over every word
+
+### Mike Wirthlin
+Networking and Resumes
+
+![networking-1](Immerse/Connections-1)
+![networking-2](Immerse/Connections-2)
+![networking-3](Immerse/Connections-3)
+![networking-4](Immerse/Connections-4)
+![networking-5](Immerse/Connections-5)
 
 ----------------------------------
 Initially created by Ryan Johnson, August 2020.
