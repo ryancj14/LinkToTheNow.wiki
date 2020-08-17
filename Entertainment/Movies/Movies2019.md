@@ -152,7 +152,6 @@
 - Elf
 - Downton Abbey
 - Father of the Bride
-
 ***
 
 ### Best New Movies of 2019
@@ -213,3 +212,6 @@ Katie, Roommates (including Trevor), and Annie, Brynn, and Abbey
     - Downton Abbey
     - The Rise of Skywalker (!!!)
     - Knives Out
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

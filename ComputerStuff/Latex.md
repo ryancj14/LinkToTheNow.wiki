@@ -6,3 +6,6 @@ In VS Code, install the Extension called *LaTeX Workshop* to see pdf previews fo
 
 ![latex-1](/Images/Latex-1.png)
 ![latex-2](/Images/Latex-2.png)
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

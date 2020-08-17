@@ -534,3 +534,6 @@ My 2-Slide Powerpoint Presentation:
 
 Here is an excellent written tutorial on Miniconda: 
 https://protostar.space/why-you-need-python-environments-and-how-to-manage-them-with-conda
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

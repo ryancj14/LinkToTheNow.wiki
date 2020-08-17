@@ -1,70 +1,103 @@
+## Pull Requests
+Pull requests are changes in the code of an open-source project being submitted to the project developers. If the changes are approved and pass tests, they can be merged by developers into the project. If you know you have something meaningful to contribute to a project, it would be a great idea to submit a pull request. 
+
 ## How to submit a PR (Pull Request)
+**1.** Go to the repository you would like to contibute to in GitHub and click the 'Fork' button in the top right corner.
 
-**1.** Go to the repository you would like to contibute to and click the Fork button in the top right corner.
+![pullRequests-1](Ryan2020/pullRequests-1.png)
 
-![GitHub-1](https://github.com/ryancj14/LinkToTheNow/wiki/Images/GitHub-1.png)
+**2.** Clone your forked repository locally. Then, make a new branch. Checkout that branch and make the desired changes. An example might be:
+```
+git clone https://github.com/byuccl/MyRepo
+cd MyRepo
+git branch mybranch
+git checkout mybranch
+<do some editing on myFile>
+git commit --signoff myFile -m "Commit message"
+```
 
-**2.** Clone your forked repository and make a new branch. Checkout that branch and make the desired changes.
+**3.** Whenever you commit, make sure to --signoff (or simply run `git cm` if your .gitconfig file includes the alias. See the end of this page for an [example .gitconfig file](#.gitconfig)). Also only add the necessary files to the commits. This way you are intentional and perfectly aware of what you will be contributing to the project.
 
-**3.** Whenever you commit, make sure to --signoff (or simply run `git cm` if your .gitconfig file includes the alias. See the end of this file for an example .gitconfig file). Also only add the necessary files to the commits. This way you are intentional and perfectly aware of what you will be contributing to the project.
+**4.** Once you've committed the changes you would like to your repo in GitHub (`git push`), click on the 'Compare' button, and from there you will see the green button 'Create Pull Request'. See the pictures below, but remember not to use your master branch like I did. Better to make a branch with a specific name for your changes (see [Contribution Best Practices](#Important-Best-Practices-for-Contributions) below).
 
-**4.** Once you've committed the changes you would like to your repo (in GitHub), click on the compare changes button, and from there you will see the option to create a pull request. See the pictures below, but remember not to use your master branch like I did it. Better to make a branch with a specific name for your changes.
+![pullRequests-2](Ryan2020/pullRequests-2.png)
 
-![GitHub-2](https://github.com/ryancj14/LinkToTheNow/wiki/Images/GitHub-2.png)
+![pullRequests-3](Ryan2020/pullRequests-3.png)
 
-![GitHub-3](https://github.com/ryancj14/LinkToTheNow/wiki/Images/GitHub-3.png)
-
-**5.** Finally, work with the repository members to clear up any issues and once the pull is accepted, it will be merged.
+**5.** Give the pull request a good title and description, and submit. Finally, work with the repository members to clear up any issues and once the pull looks good, a developer will merge it.
 ***
 
 ## Important Best Practices for Contributions
-**_First_**, make sure you make each of your changes on different branches with names associated with the changes. Don't commit to your master branch. Keep the master branch of your fork open for updating to the most recent version of the main repository.
+**_First_**, make sure to make each of your changes on different branches with names related to the changes. Don't commit to your master branch. Keep the master branch of your fork open for updating to the most recent version of the main repository.
 
 A few useful commands:
 * `git branch -d [branch_name]`  (deletes the branch)
 * `git branch -m \<old_name> \<new_name>`  (renames a branch)
-* `git log --all --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit`  (from Prof. Nelson, good way to visualize all of your branches and commits, easily included in .gitconfig file under `lg` so that you can simply run `git lg`)
+* `git log --all --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit`  (good way to visualize all of your branches and commits, easily included in the .gitconfig file under `lg` so that you can simply run `git lg` -- See [example .gitconfig file](#.gitconfig) at bottom of this page.)
 ***
 
-**_Second_**, you want to make sure your pull request is connected to the most recent version of the project. To do this, you can actually rebase your changes on top of the most recent master. This is something you will probably do after the changes are approved in Github.
+**_Second_**, make sure your pull request is connected to the most recent commit of the project. This is most important if there is a conflict in the pull request preventing a merge. To do this, you can actually rebase your changes on top of the most recent master.
 
 Instructions for updating your forked repo branch with the most recent master from the main repository and rebasing branches, using symbiflow's fpga-tool-perf as an example:
-1. `git remote add symbiflow https://github.com/SymbiFlow/fpga-tool-perf.git` (first time only)
-2. `git fetch symbiflow`
-3. `git checkout master`
-4. `git pull symbiflow master`
-5. `git push origin master` (this way your master is up to date with the upstream master)
+1. `git remote add symbiflow https://github.com/SymbiFlow/fpga-tool-perf.git` (first time only -- adds symbiflow as a named reference from which you can pull)
+2. `git fetch symbiflow` (Updates symbiflow to its current state)
+3. `git checkout master` 
+4. `git pull symbiflow master` (Updates your master with symbiflow's current master)
+5. `git push origin master` (Gives your forked repo the updated master)
 6. `git checkout <branch>`
-7. `git rebase master` (+ solve confilcts if there are some)
-8. `git push --force origin <branch>`
+7. `git rebase master` (if there are conflicts, resolve them, stage the previously conflicting files, and `git rebase --continue`)
+8. `git push --force origin <branch>` (Forces the forked repo to accept the updated branch)
 
 Repeat steps 6-8 for each branch that needs to be updated. 
 
 Repeat steps 2-5 every time your master needs to be updated.
 ***
 
-**_Third_**, many projects have a coding standard. However, many symbiflow projects maintain their coding standard using yapf.
+**_Third_**, open-source projects have coding standards. SymbiFlow projects, and many others, maintain their coding standard using yapf.
 
-In the case of `fpga-tool-perf`, running `make format` standarizes the code. Look at the MakeFile of your project to see if one of your make commands will do this, like below:
+Symbiflow projects use `make format` to do this. Look at the Makefile of your project to see if there is an easy command you can run. It will look something like this in the Makefile:
 ```
 format: ${PYTHON_SRCS}
 	yapf -i $?
 ```
-This goes through each python file and standardizes it. Thus, you will want to run this command as the last step for any pull request you make.
+This goes through each python file and standardizes it. Thus, you will want to run this command as the last step before submitting or merging any pull request you make.
 ***
 
-**_Fourth_**, you will want to condense all of your changes (commits) down to one commit summarizing the changes. This should also be done after changes are approved in Github.
+**_Fourth_**, you may want to condense all of your changes (commits) down to one or two commits summarizing the changes.
 
-Instructions for squashing commits:
+Instructions for squashing multiple commits into one:
 1. `git checkout <branch>`
-1. `git rebase -i <master-commit-hash>`
-2. Change the type of change you want to do to `s` (short for squash) for all the commits but the first (keep the first as `pick`)
-3. Update the commit message (to briefly summarize all changes)
-4. `git push --force origin <branch>`
+2. `git rebase -i <master-commit-hash>`
+3. Change the type of change you want to do to `s` (short for squash) for all the commits but the first (the one at the top -- keep that one as `pick`)
+4. Update the commit message (to briefly summarize all changes) and then save.
+5. `git push --force origin <branch>`
+***
+
+## Issues
+Issues highlight problems, suggestions, or bugs that need to be implemented or fixed. If you want to discuss an bug/implementation/idea with the other contributors/developers, create an issue to get a discussion going.
+
+One of the best features of the issue is that they can be linked to a pull request that resolves it, so that when the pull request is merged, the issue is closed.
+
+## How to create an Issue
+**1.** Go to the repository in GitHub and click on the 'Issues' tab.
+
+**2.** Click on the green 'New Issue' button. Specify a title and write a description of the issue.
+
+![pullRequests-4](Ryan2020/pullRequests-4.png)
+
+**3.** To attach an issue to a pull request, you simply need to reference the issue in the description of the pull request with one of the key words below followed by "#\<issue-number>"
+```
+close     closes    closed
+fix       fixes     fixed
+resolve   resolves  resolved
+```
+```
+fixes #221
+```
 ***
 
 ## .gitconfig
-If you don't have the alias section in your .gitconfig file, add it. Running `git cm` for signed-off commits and `git lg` to keep track of branches has been especially useful for me.
+If you don't have an alias section in your `.gitconfig` file, add it. An example is shown below. Running `git cm` for signed-off commits and `git lg` to keep track of branches has been especially useful for me.
 
 ```
 # This is Git's per-user configuration file.
@@ -83,3 +116,6 @@ If you don't have the alias section in your .gitconfig file, add it. Running `gi
         lg = log --all --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
         fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
 ```
+
+----------------------------------
+Initially created by Ryan Johnson, August 2020.

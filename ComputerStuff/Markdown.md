@@ -184,3 +184,6 @@ Images are similar to links to other pages, but with an `!` in front.
 To work with Markdown from within VS Code, download the `Github Markdown Preview` Extension. 
 
 Then you can click the `Open Preview to the Side` Icon on the top right of the editing window to open the preview of the Markdown you have open.
+
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

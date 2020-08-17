@@ -1,10 +1,13 @@
 # FPGA-TOOL-PERF
-This is the documnet for all things fpga-tool-perf.
+This is the document for all things fpga-tool-perf.
+
+#### UPDATE: Most all of what you see here can now be found in the fpga-tool-perf wiki, and in a more understandable format. Check that out: https://github.com/SymbiFlow/fpga-tool-perf/wiki
+
 If you are just getting started, start at the download process [here](#download-process-for-fpga-tool-perf:).
 
-Look down [here](#fpga-tool-perf-comparison-examples) for some examples of output recieved from running fpga-tool-perf. You can compare a project run from vpr and vivado.
+Look down [here](#fpga-tool-perf-comparison-examples) for some examples of output recieved from running fpga-tool-perf. You can compare a project run from vpr and vivado. This is not found in the repo's wiki.
 
-Look [here](#solutions-to-errors-i've-encountered) for current errors I have been running into and solutions for old ones.
+Look [here](#solutions-to-errors-i've-encountered) for current errors I have been running into and solutions for old ones. This is not found in the repo's wiki.
 
 ## Download Process for fpga-tool-perf:
 
@@ -17,11 +20,11 @@ make conda
 ```
 ***
 #### *2.*
-With the conda environment correctly installed, run the following to activate the environment:
+With the conda environment correctly installed, run the following (from within the fpga-tool-perf directory) to activate the environment:
 ```
 source env.sh
 ```
-Place the following at the end of your .bashrc file when you will be using fpga-tool-perf
+You may consider inserting the following at the end of your .bashrc file when you will be using fpga-tool-perf:
 ```
 export VIVADO_SETTINGS=${HOME}/Xilinx_2017.2/Vivado/2017.2/settings64.sh
 cd ~/fpga-tool-perf 
@@ -30,16 +33,14 @@ source env.sh
 echo "## in fpga-tool-perf mode ##"
 echo
 ```
+But either way, make sure you do export the location of the `setting64.sh` file as `VIVADO_SETTINGS` as shown above.
 ***
 #### *3.*
-With conda environment activated, run these commands:
+With the conda environment activated, run this command:
 ```
-conda install edalize
-conda install terminaltables
-conda install asciitable
-conda install colorclass
-conda install pandas
+pip install -r conf/requirements.txt
 ```
+For some reason, the make process fails to finish this on its own, but I see a Pull Request open that may fix this.
 ***
 #### *4.*
 Run tests to your heart's content:
@@ -47,30 +48,11 @@ Run tests to your heart's content:
 Here is a good one to start with: 
 ```
 python3 fpgaperf.py --toolchain vivado --project oneblink --board arty
-
 ```
 Some things to note:
 * `Writing to build/oneblink_vivado_xc7_a35tcsg324-1_arty_xdc_carry-n`
     * Go to this directory after the run and look at meta.json. This is where the details of the run are recorded in json format.
-* There is no clock information in the printed statistics. This must be a functionality that hasn't been developed yet for the vivado toolchain.
-* It says `Unable to recognize Vivado version` at the end of the run. You can ignore this.
-***
-PS. I added a few lines of text to the fpgaperf.py file which I found helpful in seeing what is going on. You can add them as well if you would like. The lines I added are as follows and each comes before a function of a similar name or has an obvious placement:
-
-```python
-print("Parsing Arguments........")  # place at beginning of main
-print("\nListing Toolchains.......")
-print("\nListing Projects.........")
-print("\nListing Seedables........")
-print("\nChecking Environment.....")
-print("\nContinuing...............")  # place at end of main before run() function call
-print("\nGetting Constraints......")
-print("\nStarting Project.........")  # place before project() function call
-print("\nRunning Project..........")      
-print("\nPrinting Stats...........")
-print("\nWriting Metadata.........")
-```
-***
+* There is no clock information in the printed statistics of this specific project. Processing vivado toolchain's output may need some improvement.
 
 Now that you have an idea of what to expect from a run, go ahead and continue with these various tests with differing toolchains, projects, and boards to make sure each one works:
 ```
@@ -81,21 +63,23 @@ python3 fpgaperf.py --toolchain vpr-fasm2bels --project oneblink --board basys3
 ## THE ABOVE TEST DID NOT WORK AT THE TIME OF THIS WRITING ##
 python3 fpgaperf.py --toolchain vpr --project baselitex --board arty
 ```
-To verify that you have the correct conda environment active, you can run:
-```
-conda info --envs
-```
-which will give you an output:
-```
-# conda environments:
-#
-base                     /home/student/fpga-tool-perf/env/conda
-fpga-tool-perf-env    *  /home/student/fpga-tool-perf/env/conda/envs/fpga-tool-perf-env
-```
-The one with an asterisk after the name is the currently active environment, so if fpga-tool-perf-env is not active, run `source env.sh` again to activate it.
+Run with `--verbose` to more easily debug any errors
+
+>To verify that you have the correct conda environment active, you can run:
+>```
+>conda info --envs
+>```
+>which will give you an output:
+>```
+># conda environments:
+>#
+>base                     /home/student/fpga-tool-perf/env/conda
+>fpga-tool-perf-env    *  /home/student/fpga-tool-perf/env/conda/envs/fpga-tool-perf-env
+>```
+>The one with an asterisk after the name is the currently active environment, so if fpga-tool-perf-env is not active, run `source env.sh` again to activate it.
 ***
 #### *5.*
-Try these commands as well. They should all be quick and easy. 
+Try these commands as well. They should all be quick and possibly useful if you look into what they do below. 
 ```
 python3 fpgaperf.py --list-toolchains
 python3 fpgaperf.py --list-projects
@@ -105,6 +89,7 @@ python3 fpgaperf.py --check-env --toolchain vivado
 ## This one will return "vivado: false", because 
 ## vivado isn't started until an actual run
 ```
+***
 #### *6.*
 To run a single test:
 ```
@@ -114,20 +99,8 @@ To test every combination of project, toolchain, and board supported:
 ```
 python3 exhaust.py
 ```
-There are a few issues. I could not get this to work right away. I had to address an error popping up deep within the env/conda directory in a file called `pool.py`. I added `True, ` to line 245 and now it is running. For some reason, there was an assignment, but it only assigned one of the variables that it listed, and that was the first issue. 
-***
-PS. I added a few lines of text to the `exhaust.py` file. You know the drill:
 
-```python
-print("Parsing Arguments........")  # place at beginning of main
-print("\nGetting Tasks............")
-print("\nRunning Project..........") 
-print("\nCollecting Results.......")
-print("\nPrinting Summary Table...")
-```
-***
-
-One thing to keep in mind with `exhaust.py` is that it only works if there are no other builds (from `fpgaperf.py` for example) in the same directory as the `exhaust.py` builds.
+Run with `--verbose` to more easily debug any errors
 
 # fpga-tool-perf comparison examples
 
@@ -141,75 +114,82 @@ I have also included a few of my [observations](#notes) regarding these runs.
 
 ## LITEX-LINUX Project
 #### SETTINGS
-Settings  | vpr         | vivado      
---------- | ----------- | ------
-Design    | litex-linux_vpr_xc7_a35tcsg324-1_arty_pcf_sdc_xdc_carry-n| litex-linux_vivado_xc7_a35tcsg324-1_arty_xdc_carry-n 
-Family    | xc7         | xc7
-Device    | a35t        | a35t
-Package   | csg324-1    | csg324-1
-Project   | litex-linux | litex-linux
-Toolchain | vpr         | vivado       
-Strategy  | None        | None
-Carry     | False       | False
-Seed      | default     | default
+Settings  | vpr         | vivado      | yosys-vivado     
+--------- | ----------- | ----------- | ------------
+Design | litex-linux_vpr_xc7_a35tcsg324-1_arty_pcf_sdc_xdc_carry-n | litex-linux_vivado_xc7_a35tcsg324-1_arty_xdc_carry-n | litex-linux_yosys-vivado_xc7_a35tcsg324-1_arty_xdc_carry-n
+Family    | xc7         | xc7         | xc7
+Device    | a35t        | a35t        | a35t
+Package   | csg324-1    | csg324-1    | csg324-1
+Project   | litex-linux | litex-linux | litex-linux
+Toolchain | vpr         | vivado      | yosys-vivado
+Strategy  | None        | None        | None
+Carry     | False       | False       | False
+Seed      | default     | default     | default
 
 #### VPR CLOCKS
 Clock domain   | Actual freq | Requested freq | Met? | Setup violation | Hold violation
 -------------- | ----------- | -------------- | ---- | --------------- | --------------
-sys_clk        | 57.535 MHz  | 60.002 MHz     | False| -0.715 ns       | 0.000 ns       
-clk200_clk     | 244.934 MHz | 0.000 MHz      | True | 0.000 ns        | 0.000 ns
+| sys_clk      | 56.270 MHz  | 60.002 MHz     | False   | -1.105 ns       | 0.000 ns       |
+| clk200_clk   | 227.871 MHz | 0.000 MHz      | unknown | 0.000 ns        | 0.000 ns       |
 #### VIVADO CLOCKS
 Clock domain   | Actual freq | Requested freq | Met? | Setup violation | Hold violation
 -------------- | ----------- | -------------- | ---- | --------------- | --------------
 soc_pll_clk200 | 849.618 MHz | 200.000 MHz    | True | 0.000 ns        | 0.000 ns       
 eth_rx_clk     | 122.175 MHz | 25.000 MHz     | True | 0.000 ns        | 0.000 ns       
 eth_tx_clk     | 107.021 MHz | 25.000 MHz     | True | 0.000 ns        | 0.000 ns       
-sys_clk        | 87.835 MHz  | 60.002 MHz     | True | 0.000 ns        | 0.000 ns       
+sys_clk        | 87.835 MHz  | 60.002 MHz     | True | 0.000 ns        | 0.000 ns
+#### YOSYS-VIVADO CLOCKS
+Clock domain   | Actual freq | Requested freq | Met? | Setup violation | Hold violation
+-------------- | ----------- | -------------- | ---- | --------------- | --------------
+ soc_pll_clk200 | 330.033 MHz | 200.000 MHz    | True | 0.000 ns        | 0.000 ns       |
+| eth_rx_clk     | 159.872 MHz | 25.000 MHz     | True | 0.000 ns        | 0.000 ns       |
+| eth_tx_clk     | 148.456 MHz | 25.000 MHz     | True | 0.000 ns        | 0.000 ns       |
+| sys_clk        | 125.063 MHz | 60.002 MHz     | True | 0.000 ns        | -0.172 ns      |
 
 #### RUNTIMES
-Stage        | Run Time (vpr) | Run Time (vivado) 
------------- | -------------- | ----------------- 
-prepare      | 0.138          | 0.166             
-synthesis    | 0.004          | 151.000           
-optimization | N/A            | 17.000            
-packing      | 0.004          | N/A               
-placement    | 0.004          | 35.000            
-routing      | 0.004          | 37.000            
-fasm         | 0.004          | N/A               
-checkpoint   | 0.004          | N/A               
-bitstream    | 0.004          | 23.000            
-reports      | N/A            | 8.000             
-total        | 0.163          | 382.822           
-nop          | 0.003          | 0.003             
-fasm2bels    | N/A            | N/A               
+Stage        | Run Time (vpr) | Run Time (vivado) | Run Time (yosys-vivado)
+------------ | -------------- | ----------------- | -----------------
+prepare      | 0.092          | 0.207             | 0.103
+synthesis    | 128.670        | 126.000           | 112.710
+optimization | N/A            | 13.000            | 12.000 
+packing      | 95.650         | N/A               | N/A
+placement    | 113.470        | 28.000            | 31.000 
+routing      | 501.770        | 29.000            | 31.000 
+fasm         | 82.254         | N/A               | N/A 
+checkpoint   | N/A            | N/A               | 14.000
+bitstream    | 115.374        | 19.000            | 22.000
+reports      | N/A            | 5.000             | N/A
+total        | 1243.399       | 318.960           | 222.710
+nop          | 0.002          | 0.002             | 0.003
+fasm2bels    | N/A            | N/A               | N/A
 
 #### RESOURCES
-Resource | Used (vpr) | Used (vivado) 
--------- | ---------- | ------------- 
-BRAM     | 85         | 81.0          
-CARRY    | 325        | 260           
-DFF      | 5271       | 4883          
-GLB      | N/A        | N/A           
-IOB      | 89         | 89            
-LUT      | 7705       | 6207          
-PLL      | 1          | 1             
+Resource | Used (vpr) | Used (vivado) | Used (yosys-vivado)
+-------- | ---------- | ------------- | -------------------
+BRAM     | 85         | 81.0          | 85
+CARRY    | 325        | 260           | 323
+DFF      | 5271       | 4883          | 5284
+GLB      | N/A        | N/A           | N/A
+IOB      | 89         | 89            | 92 
+LUT      | 10985      | 6207          | 9650
+PLL      | 1          | 1             | 1
 
 ***
 ***
 
 ## PICOSOC Project
 #### SETTINGS
-Settings  | Value (vpr)  | Value (vivado)
---------- | ------------ | --------------
-Design    | picosoc-wrap_vpr_xc7_a35tcpg236-1_basys3_pcf_sdc_carry-n | picosoc-wrap_vivado_xc7_a35tcpg236-1_basys3_xdc_carry-n
-Family    | xc7          | xc7
-Device    | a35t         | a36t
-Package   | cpg236-1     | cpg236-1
-Project   | picosoc-wrap | picosoc-wrap
-Toolchain | vpr          | vivado
-Strategy  | None         | None
-Carry     | False        | False
-Seed      | default      | default
+Settings  | Value (vpr)  | Value (vivado) | Value (yosys-vivado)
+--------- | ------------ | -------------- | --------------------
+Design | picosoc-wrap_vpr_xc7_a35tcpg236-1_basys3_pcf_sdc_carry-n | picosoc-wrap_vivado_xc7_a35tcpg236-1_basys3_xdc_carry-n | picosoc-wrap_yosys-vivado_xc7_a35tcpg236-1_basys3_xdc_carry-n
+Family    | xc7          | xc7            | xc7
+Device    | a35t         | a36t           | a36t
+Package   | cpg236-1     | cpg236-1       | cpg236-1
+Project   | picosoc-wrap | picosoc-wrap   | picosoc-wrap
+Toolchain | vpr          | vivado         | yosys-vivado
+Strategy  | None         | None           | None
+Carry     | False        | False          | False
+Seed      | default      | default        | default
 
 #### VPR CLOCKS
 Clock domain | Actual freq | Requested freq | Met? | Setup violation | Hold violation
@@ -219,34 +199,38 @@ clk          | 60.981 MHz  | 0.000 MHz      | unknown | 0.000 ns     | 0.000 ns
 Clock domain | Actual freq | Requested freq | Met? | Setup violation | Hold violation
 -------------| ----------- | -------------- | ---- | --------------- | --------------
 clk          | 107.043 MHz | 100.000 MHz    | True | 0.000 ns        | 0.000 ns
+#### YOSYS-VIVADO CLOCKS
+Clock domain | Actual freq | Requested freq | Met? | Setup violation | Hold violation
+-------------| ----------- | -------------- | ---- | --------------- | --------------
+clk          | 104.351 MHz | 100.000 MHz    | True | 0.000 ns        | 0.000 ns       |
 
 #### RUNTIMES
-Stage        | Run Time (vpr) | Run Time (vivado)
------------- | -------------- | -----------------
-prepare      | 0.154          | 0.144
-synthesis    | 0.007          | 125.000
-optimization | N/A            | 15.000
-packing      | 0.005          | N/A
-placement    | 0.005          | 17.000
-routing      | 0.005          | 38.000
-fasm         | 0.005          | N/A
-checkpoint   | N/A            | N/A
-bitstream    | 0.007          | 19.000
-reports      | N/A            | N/A
-total        | 0.188          | 325.967
-nop          | 0.004          | 0.004
-fasm2bels    | N/A            | N/A
+Stage        | Run Time (vpr) | Run Time (vivado) | Run Time (yosys-vivado)
+------------ | -------------- | ----------------- | --------
+prepare      | 0.089          | 0.103             | 0.141
+synthesis    | 44.750         | 67.000            | 31.050 
+optimization | N/A            | 11.000            | 11.000
+packing      | 35.330         | N/A               | N/A
+placement    | 27.400         | 11.000            | 14.000
+routing      | 34.150         | 25.000            | 23.000
+fasm         | 32.574         | N/A               | N/A
+checkpoint   | N/A            | N/A               | N/A
+bitstream    | 29.611         | 9.000             | 11.000
+reports      | N/A            | N/A               | N/A
+total        | 281.454        | 192.785           | 90.050 
+nop          | 0.003          | 0.002             | 0.002
+fasm2bels    | N/A            | N/A               | N/A
 
 #### RESOURCES
-Resource | Used (vpr) | Used (vivado)
--------- | ---------- | -------------
-BRAM     | 3          | 2
-CARRY    | 279        | 184
-DFF      | 1361       | 1387
-GLB      | N/A        | N/A
-IOB      | 35         | 35
-LUT      | 2893       | 2777
-PLL      | 0          | 0
+Resource | Used (vpr) | Used (vivado) | Used (yosys-vivado)
+-------- | ---------- | ------------- | -------------------
+BRAM     | 3          | 2             | 3
+CARRY    | 279        | 184           | 243
+DFF      | 1361       | 1387          | 1367
+GLB      | N/A        | N/A           | N/A
+IOB      | 35         | 35            | 35
+LUT      | 4077       | 2777          | 3822
+PLL      | 0          | 0             | 0
 
 ***
 ***
@@ -273,23 +257,6 @@ bufg             | 188.149 MHz | 0.000 MHz  | False | -5.315 ns      | 0.000 ns
 Clock domain | Actual freq | Requested freq | Met? | Setup violation | Hold violation
 -------------| ----------- | -------------- | ---- | --------------- | --------------
 
-#### RUNTIMES
-Stage        | Run Time (vpr) | Run Time (vivado)
------------- | -------------- | -----------------
-prepare      | 0.897          | 0.156
-synthesis    | 0.012          | 29.000
-optimization | N/A            | 10.000
-packing      | 0.007          | N/A
-placement    | 0.008          | N/A
-routing      | 0.005          | 16.000
-fasm         | 0.004          | N/A
-checkpoint   | N/A            | N/A
-bitstream    | 4.450          | 16.000
-reports      | N/A            | N/A
-total        | 5.382          | 170.435
-nop          | 0.021          | 0.002
-fasm2bels    | N/A            | N/A
-
 #### RESOURCES
 Resource | Used (vpr) | Used (vivado)
 -------- | ---------- | -------------
@@ -300,29 +267,32 @@ GLB      | N/A        | N/A
 IOB      | 33         | 33
 LUT      | 5          | 4
 PLL      | 0          | 0
-
 ***
 ***
 
 ### Notes
 
-With these project runs, there are a few things I have learned.
+With these project runs, there are a few things I have taken note of:
 
 1. the symbiflow/vpr toolchain is many many times faster than vivado.
 2. the vivado toolchain uses resources more effectively. In the linux-litex project for example, fitting into 6207 luts, what vpr needed 7705 luts to do.
 
-Both of these observations make sense and verify things that I've learned from my professors over the course of my time in the immerse program.
+Both of these observations verify things that I've learned from my professors over the course of my time in the immerse program.
 
+I would like to learn more about the clocks, and why they are the way they are. (specifically why vivado would generate four clocks and vpr would generate only two for the litex-linux project and why there is no requested frequency - or a requested frequency of zero - for some vpr clocks).
 
-I would like to learn more about the clocks, and why they are the way they are. (specifically why vivado would generate four clocks and vpr would generate only two for the litex-linux project).
+Upon consulting with @acomodi through slack, he shared a few useful things with me concerning the clocks:
 
+1. So, VPR is not actually able to get the eth clocks because those do not get into the clock network. They come from IOPADs that are not connected to any BUFGCTRL, therefore they are unseen by VPR. We could add BUFGCTRLs there, but the problem is that, if we reconvert the obtained bitstream into the placed and routed equivalent in HDL and run that through Vivado, vivado complains about the fact that a clock region has way too many clocks and fails. (This explains the difference in the number of clocks between vpr and vivado)
+
+2. Getting 0MHz for the requested frequency is most probably a results parsing bug.
 ***
 ***
 ***
 
-# Inserting a New Project into fpga-tool-perf
+## Inserting a New Project into fpga-tool-perf
 
-Ok, I actually succeeded in inserting a new project into fpga-tool-perf and getting it to work, so that is awesome. I added the counter project from the symbiflow-examples repo. These were the steps I took to do it.
+I succeeded in inserting a new project into fpga-tool-perf and getting it to work. I added the counter project from the symbiflow-examples repo. These were the steps I took to do it.
 
 #### *Part 1.*
 Add a folder within /home/student/fpga-tool-perf/src under the title of the project. For example, if the name of your project was counter:
@@ -367,7 +337,6 @@ Within the `projects` directory, create a `.json` file under the name of the pro
         }
     }
 }
-
 ```
 
 #### *Part 3.*
@@ -375,10 +344,10 @@ Test it with vpr and verilog. For example:
 ```
 python3 fpgaperf.py --project counter --toolchain vpr --board basys3
 python3 fpgaperf.py --project counter --toolchain vivado --board basys3
-python3 fpgaperf.py --project counter --toolchain vivado-yosys
+python3 fpgaperf.py --project counter --toolchain vivado-yosys --board basys3
 ```
 
-There may be errors if your `.xdl` file has the wrong syntax. Modify, debug, and run until it works, and you are done.
+There may be errors if your `.xdl` or `.pcf` files have the wrong syntax. Modify, debug, and run until it works, and you are done.
 ***
 ***
 
@@ -397,7 +366,7 @@ fpgaperf.py: error: --project argument required
 
 `--toolchain` - Which toolchain will be used
 
-`--project` - Which project will be built
+`--project` - Which project will be built on the specified board by the specified toolchain
 
 ***
 #### Other Arguments
@@ -415,9 +384,9 @@ These are arguments you can use to do something other than the normal run, and e
 ***
 
 #### Extra Arguments
-These arguments enhance or change the normal run.
+These arguments enhance/modify the normal run.
 
-`--verbose` - does not actually do anything at this point, but if the functionality was added, it would probably provide a more detailed explanation of what is happening durin each step.
+`--verbose` - turns on a logger that prints messages during the run, helping the user to know what steps are happening (and during which step an error may be occuring)
 
 `--overwrite` - does not actually do anything at this point, but if the functionality was added, it would likely overwrite any build of same project/toolchain/board/name as this one.
 
@@ -468,6 +437,7 @@ saves the file to the name:
 ```
 oneblink_vivado_xc7_a35tcpg236-1_basys3_justforfun_2_xdc_carry-n
 ```
+***
 
 # Solutions to Errors I've encountered
 
@@ -483,11 +453,9 @@ File "/home/student/fpga-tool-perf/symbiflow.py", line 408, in check_env
     'yosys': have_exec('yosys'),
 NameError: name 'have_exec' is not defined
 ```
-**Solution:** have_exec is defined in fpgaperf.py. (It got moved to utils.py and then imported into both symbiflow.py and vivado.py)
+**Solution:** have_exec is defined in fpgaperf.py. (It got moved to utils.py and then imported into both symbiflow.py and vivado.py). Fixed by a pull request.
 
 ***
-
-
 
 `Exhaust.py` (test-running each combination of project, toolchain, and board) is not working. 
 
@@ -517,16 +485,44 @@ AttributeError: 'NoneType' object has no attribute 'groups'
 
 **Solution**: The table has trouble parsing through the names of runs. Turns out the fix is to make sure that there are no other builds (like from `fpgaperf.py`) in the folder where `exhaust.py` is writing its builds to.
 
-I actually changed the default for the argument `--out-prefix` to `build/_exhaust-runs` instead of just build. I think this completely solves the problem. I will try to push this change up to fpga-tool-perf.
+I actually changed the default for the argument `--out-prefix` to `build/_exhaust-runs` instead of just build. I think this completely solves the problem. I have now successfully pushed this change up to fpga-tool-perf.
 
 ***
 
 `test_all.py` is not working.
 
-**Solution**: `test_all.py` is not needed. `Exhaust.py` essentially tests all builds.
+**Solution**: `test_all.py` is not needed. `Exhaust.py` tests all builds.
 
-# Current Errors
+***
 
-```
-python3 fpgaperf.py --toolchain vpr-fasm2bels --project oneblink --board basys3
-```
+There are packages that should be installed by pip during the creation of the conda environment (as specified in the conf/requirements.txt file, but for some reason, it isn't recognized as being installed).
+
+**Solution:** This has since been addressed in a pull request.
+***
+
+Upon redownloading `fpga-tool-perf`, the vpr toolchain is not working. This may have been the case the first time too, but I can't figure out how to get it working this time. I had Mason download it and it worked just fine for him (except for that the vpr toolchain was taking much longer than the vivado toolchain, which is not how it is supposed to be)
+
+**Solution:** The problem was I didn't have enough RAM and so it ran out of space mid-run and aborted. You probably need at least 8 GB of RAM to run SymbiFlow.
+
+# Q&A
+
+While trying to find a way to test older versions of SymbiFlow, I looked through a lot of the way that fpga-tool-perf runs the make file and generates a conda environment. However, I found out that it would be very difficult to implement at this point, and @acomodi comfirmed this:
+
+**Question:**
+Is there a way to test an older version of SymbiFlow with fpga-tool-perf, to compare the runtimes of then to now? It seems like that would be a useful feature, especially to see how much the tools are improving as more work is done on them.
+
+**Answer:** So, currently symbiflow and vpr are under developement regarding the ways to run the symbiflow toolchain.
+Currently, changing to a previous version of symbiflow would be rather tricky
+Once things are more stable, I think this is something we'll enable
+as it is actually a good thing to check the trends of the tool
+***
+
+Also, I was looking through wrapper.py and asked:
+
+**Question:** What are wrappers and what does wrapper.py do?
+
+**Answer:** I haven't yet used that code, for what I know it was originally intended to have an automatic way to generate modules to wrap certain designs (e.g. picosoc, vexriscv, etc), but I do not have any more detailed info about that.
+We are not making use of those currently
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

@@ -60,3 +60,5 @@ vi $HOME/.exrc
 
 ***
 
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

@@ -422,3 +422,6 @@ proc generate_cell_distribution_dictionary { } {
 	return $cell_dictionary
 }
 ```
+
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

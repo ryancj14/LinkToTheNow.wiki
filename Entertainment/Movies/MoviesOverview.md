@@ -55,3 +55,6 @@ See my extra pages about each franchise below:
 - [Pixar](https://github.com/ryancj14/LinkToTheNow/wiki/Pixar)
 - [Disney](https://github.com/ryancj14/LinkToTheNow/wiki/Disney)
 - [Star Wars](https://github.com/ryancj14/LinkToTheNow/wiki/SW)
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

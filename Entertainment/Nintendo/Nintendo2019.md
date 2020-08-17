@@ -23,3 +23,6 @@
 10. **Katie** (6.1)
 
 Once again, just siblings, roommates, and Brian, but this time with Trevor as an honorary roommate.
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.

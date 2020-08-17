@@ -44,3 +44,6 @@ My various entertainment interests:
     - Super Mario
 
 Also, check out my extensive notes on [fpga-tool-perf](https://github.com/ryancj14/LinkToTheNow/wiki/fpga-tool-perf) and [conda](https://github.com/ryancj14/LinkToTheNow/wiki/Conda) from my Summer in the immerse program.
+
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

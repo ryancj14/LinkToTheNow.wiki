@@ -69,3 +69,6 @@ This is how you move files between machines.
 ### Errors
 
 When my ssh stopped working, I just deleted the .ssh folders in both my local and virtual machines and then restarted the keymaking and sharing process. And I'm happy to say that it worked!
+
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

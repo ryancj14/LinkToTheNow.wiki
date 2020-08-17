@@ -104,3 +104,5 @@ function friday() {
 }
 ```
 
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

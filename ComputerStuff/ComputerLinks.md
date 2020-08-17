@@ -9,3 +9,6 @@ These are my personal computer notes and references for working with my computer
 * [TCL](https://github.com/ryancj14/LinkToTheNow/wiki/TCL)
 * [Ubuntu VM](https://github.com/ryancj14/LinkToTheNow/wiki/UbuntuVM)
 * [VS Code](https://github.com/ryancj14/LinkToTheNow/wiki/VS_Code)
+
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

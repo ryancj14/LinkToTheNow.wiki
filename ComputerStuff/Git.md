@@ -97,3 +97,6 @@ This can be done by doing:
 2. Change the type of change you want to do to s for all the commits but the first
 3. Update the commit message
 4. git push --force origin <branch>
+
+----------------------------------
+Initially created by Ryan Johnson, June 2020.

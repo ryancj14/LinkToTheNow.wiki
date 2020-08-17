@@ -534,3 +534,6 @@ The `__init__.py` files are required to make Python treat directories containing
 funct(1)(2)
 ```
 In the above example `funct(1)`, a function with `1` as an argument, **returns** a certain function which is then called with `2` as its argument. So yes, pretty interesting.
+
+----------------------------------
+Initially created by Ryan Johnson, July 2020.
