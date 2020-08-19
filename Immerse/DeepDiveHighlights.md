@@ -29,6 +29,7 @@ Diversity is a big advantage to companies.
 Why Research?
 - to make things better
 - to create something new
+
 ![research-1](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Research-1.png)
 
 ### David Pixton
