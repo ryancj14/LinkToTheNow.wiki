@@ -68,7 +68,9 @@ This is how you move files between machines.
 
 ### Errors
 
-When my ssh stopped working, I just deleted the .ssh folders in both my local and virtual machines and then restarted the keymaking and sharing process. And I'm happy to say that it worked!
+1. When my ssh stopped working, I just deleted the .ssh folders in both my local and virtual machines and then restarted the keymaking and sharing process. And I'm happy to say that it worked!
+
+2. SSH connection stopped working, but only for VS Code (Remote-SSH). The solution was to `rm -rf ~/.vscode-server` on the remote Linux server.
 
 ----------------------------------
 Initially created by Ryan Johnson, June 2020.
