@@ -221,5 +221,20 @@ do
 done
 ``` 
 
+***
+
+#### The best way to analyze a command run
+
+\>& - save the output of the command into a file
+Ex: `make counter_arty >& counter_arty.log`
+
+control+z to stop the run
+
+`bg` to have the command keep running in the background
+
+`jobs` shows what is running in the background
+
+`tail -f counter_arty.log &` or other filename to see the final lines as it runs.
+
 ----------------------------------
 Initially created by Ryan Johnson, June 2020.
