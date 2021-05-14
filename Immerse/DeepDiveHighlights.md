@@ -64,5 +64,9 @@ Networking and Resumes
 
 ![networking-5](https://github.com/ryancj14/LinkToTheNow/wiki/Immerse/Networking5.png)
 
+### 12 May 2021 - The Research Enterprise - Ryan Camacho
+
+Research is paid for by government, companies, individuals and philanthropic groups.
+
 ----------------------------------
 Initially created by Ryan Johnson, August 2020.
